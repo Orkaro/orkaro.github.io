@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orkaro: um time de agentes de IA a partir de uma mensagem</title>
+<meta name="description" content="Descreva o trabalho em um chat. O Orkaro planeja um time de agentes de IA, dá um modelo a cada um e executa o fluxo enquanto você acompanha. Em breve.">
+<meta name="generator" content="HTML6 and CSS4 (neither exists yet)">
+<meta name="theme-color" content="#050609">
+<link rel="canonical" href="https://orkaro.com/pt/">
+<link rel="alternate" hreflang="en" href="https://orkaro.com/">
+<link rel="alternate" hreflang="pt-BR" href="https://orkaro.com/pt/">
+<link rel="alternate" hreflang="x-default" href="https://orkaro.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Orkaro">
+<meta property="og:url" content="https://orkaro.com/pt/">
+<meta property="og:title" content="Descreva o trabalho. Um time de agentes de IA faz.">
+<meta property="og:description" content="Orquestração de fluxos multiagente. Em breve.">
+<meta property="og:image" content="https://orkaro.com/media/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/media/film-poster.jpg" as="image">
+<link rel="stylesheet" href="/css/site.css?v=0ffe4fe5">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/js/site.js?v=0ffe4fe5" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="4.5 4.5 23 23"><path fill="currentColor" d="M10.80 26.26L10.98 25.77L11.39 24.55L11.82 23.32L12.25 22.09L12.71 20.85L13.19 19.61L13.71 18.38L14.26 17.15L14.87 15.93L15.52 14.72L16.24 13.52L17.03 12.34L17.89 11.18L18.83 10.04L19.86 8.93L20.60 8.20L20.56 8.58L20.44 9.73L20.36 10.89L20.31 12.06L20.29 13.24L20.30 14.42L20.35 15.62L20.44 16.81L20.56 18.02L20.73 19.22L20.94 20.43L21.19 21.64L21.48 22.84L21.82 24.05L22.21 25.26L22.41 25.55A11.5 11.5 0 1 0 10.80 26.26Z"/></symbol></svg><svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-claudecode" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path clip-rule="evenodd" d="M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z"></path></symbol>
+<symbol id="i-codex" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path clip-rule="evenodd" d="M8.086.457a6.105 6.105 0 013.046-.415c1.333.153 2.521.72 3.564 1.7a.117.117 0 00.107.029c1.408-.346 2.762-.224 4.061.366l.063.03.154.076c1.357.703 2.33 1.77 2.918 3.198.278.679.418 1.388.421 2.126a5.655 5.655 0 01-.18 1.631.167.167 0 00.04.155 5.982 5.982 0 011.578 2.891c.385 1.901-.01 3.615-1.183 5.14l-.182.22a6.063 6.063 0 01-2.934 1.851.162.162 0 00-.108.102c-.255.736-.511 1.364-.987 1.992-1.199 1.582-2.962 2.462-4.948 2.451-1.583-.008-2.986-.587-4.21-1.736a.145.145 0 00-.14-.032c-.518.167-1.04.191-1.604.185a5.924 5.924 0 01-2.595-.622 6.058 6.058 0 01-2.146-1.781c-.203-.269-.404-.522-.551-.821a7.74 7.74 0 01-.495-1.283 6.11 6.11 0 01-.017-3.064.166.166 0 00.008-.074.115.115 0 00-.037-.064 5.958 5.958 0 01-1.38-2.202 5.196 5.196 0 01-.333-1.589 6.915 6.915 0 01.188-2.132c.45-1.484 1.309-2.648 2.577-3.493.282-.188.55-.334.802-.438.286-.12.573-.22.861-.304a.129.129 0 00.087-.087A6.016 6.016 0 015.635 2.31C6.315 1.464 7.132.846 8.086.457zm-.804 7.85a.848.848 0 00-1.473.842l1.694 2.965-1.688 2.848a.849.849 0 001.46.864l1.94-3.272a.849.849 0 00.007-.854l-1.94-3.393zm5.446 6.24a.849.849 0 000 1.695h4.848a.849.849 0 000-1.696h-4.848z"></path></symbol>
+<symbol id="i-geminicli" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M16.793 10.358v3.867L7.236 18.82v-2.8l7.751-3.728-7.75-3.728V5.763l9.556 4.595z"></path><path clip-rule="evenodd" d="M19.608 0A4.392 4.392 0 0124 4.392v15.216A4.392 4.392 0 0119.608 24H4.392A4.392 4.392 0 010 19.608V4.392A4.392 4.392 0 014.392 0h15.216zM4.26 1.444A2.816 2.816 0 001.444 4.26v15.48a2.816 2.816 0 002.816 2.816h15.48a2.816 2.816 0 002.816-2.816V4.26a2.816 2.816 0 00-2.816-2.816H4.26z"></path></symbol>
+<symbol id="i-cursor" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M22.106 5.68L12.5.135a.998.998 0 00-.998 0L1.893 5.68a.84.84 0 00-.419.726v11.186c0 .3.16.577.42.727l9.607 5.547a.999.999 0 00.998 0l9.608-5.547a.84.84 0 00.42-.727V6.407a.84.84 0 00-.42-.726zm-.603 1.176L12.228 22.92c-.063.108-.228.064-.228-.061V12.34a.59.59 0 00-.295-.51l-9.11-5.26c-.107-.062-.063-.228.062-.228h18.55c.264 0 .428.286.296.514z"></path></symbol>
+<symbol id="i-githubcopilot" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M19.245 5.364c1.322 1.36 1.877 3.216 2.11 5.817.622 0 1.2.135 1.592.654l.73.964c.21.278.323.61.323.955v2.62c0 .339-.173.669-.453.868C20.239 19.602 16.157 21.5 12 21.5c-4.6 0-9.205-2.583-11.547-4.258-.28-.2-.452-.53-.453-.868v-2.62c0-.345.113-.679.321-.956l.73-.963c.392-.517.974-.654 1.593-.654l.029-.297c.25-2.446.81-4.213 2.082-5.52 2.461-2.54 5.71-2.851 7.146-2.864h.198c1.436.013 4.685.323 7.146 2.864zm-7.244 4.328c-.284 0-.613.016-.962.05-.123.447-.305.85-.57 1.108-1.05 1.023-2.316 1.18-2.994 1.18-.638 0-1.306-.13-1.851-.464-.516.165-1.012.403-1.044.996a65.882 65.882 0 00-.063 2.884l-.002.48c-.002.563-.005 1.126-.013 1.69.002.326.204.63.51.765 2.482 1.102 4.83 1.657 6.99 1.657 2.156 0 4.504-.555 6.985-1.657a.854.854 0 00.51-.766c.03-1.682.006-3.372-.076-5.053-.031-.596-.528-.83-1.046-.996-.546.333-1.212.464-1.85.464-.677 0-1.942-.157-2.993-1.18-.266-.258-.447-.661-.57-1.108-.32-.032-.64-.049-.96-.05zm-2.525 4.013c.539 0 .976.426.976.95v1.753c0 .525-.437.95-.976.95a.964.964 0 01-.976-.95v-1.752c0-.525.437-.951.976-.951zm5 0c.539 0 .976.426.976.95v1.753c0 .525-.437.95-.976.95a.964.964 0 01-.976-.95v-1.752c0-.525.437-.951.976-.951zM7.635 5.087c-1.05.102-1.935.438-2.385.906-.975 1.037-.765 3.668-.21 4.224.405.394 1.17.657 1.995.657h.09c.649-.013 1.785-.176 2.73-1.11.435-.41.705-1.433.675-2.47-.03-.834-.27-1.52-.63-1.813-.39-.336-1.275-.482-2.265-.394zm6.465.394c-.36.292-.6.98-.63 1.813-.03 1.037.24 2.06.675 2.47.968.957 2.136 1.104 2.776 1.11h.044c.825 0 1.59-.263 1.995-.657.555-.556.765-3.187-.21-4.224-.45-.468-1.335-.804-2.385-.906-.99-.088-1.875.058-2.265.394zM12 7.615c-.24 0-.525.015-.84.044.03.16.045.336.06.526l-.001.159a2.94 2.94 0 01-.014.25c.225-.022.425-.027.612-.028h.366c.187 0 .387.006.612.028-.015-.146-.015-.277-.015-.409.015-.19.03-.365.06-.526a9.29 9.29 0 00-.84-.044z"></path></symbol>
+<symbol id="i-opencode" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M16 6H8v12h8V6zm4 16H4V2h16v20z"></path></symbol>
+<symbol id="i-qwen" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M19.713 2.825h-5.907c0-.251-.066-.503-.196-.728L12.819.728A1.46 1.46 0 0 0 11.559 0h-1.58c-.52 0-1 .275-1.26.728l-2.42 4.19a1.45 1.45 0 0 0 0 1.453l.791 1.37c.26.448.74.727 1.26.727h11.36c.52 0 1-.275 1.26-.728l.79-1.37a1.45 1.45 0 0 0 0-1.451l-.79-1.37a1.46 1.46 0 0 0-1.26-.728zM.195 9.905l2.951 5.115a1.46 1.46 0 0 0-.531.531l-.791 1.37a1.45 1.45 0 0 0 0 1.452l.79 1.37c.26.448.74.727 1.26.727h4.84c.52 0 1-.275 1.26-.728l.79-1.37a1.45 1.45 0 0 0 0-1.451L5.086 7.083a1.46 1.46 0 0 0-1.26-.728h-1.58c-.52 0-1 .276-1.26.728l-.79 1.37a1.45 1.45 0 0 0 0 1.452m15.888 13.367 2.951-5.115c.217.125.469.196.728.196h1.582c.52 0 1-.275 1.26-.728l.79-1.37a1.45 1.45 0 0 0 0-1.451l-2.42-4.191a1.46 1.46 0 0 0-1.259-.728h-1.582c-.52 0-1 .276-1.259.728l-5.678 9.838a1.45 1.45 0 0 0 0 1.452l.79 1.37c.26.448.74.727 1.26.727h1.582c.52 0 1-.275 1.26-.728z"></path></symbol>
+<symbol id="i-grok" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M9.27 15.29l7.978-5.897c.391-.29.95-.177 1.137.272.98 2.369.542 5.215-1.41 7.169-1.951 1.954-4.667 2.382-7.149 1.406l-2.711 1.257c3.889 2.661 8.611 2.003 11.562-.953 2.341-2.344 3.066-5.539 2.388-8.42l.006.007c-.983-4.232.242-5.924 2.75-9.383.06-.082.12-.164.179-.248l-3.301 3.305v-.01L9.267 15.292M7.623 16.723c-2.792-2.67-2.31-6.801.071-9.184 1.761-1.763 4.647-2.483 7.166-1.425l2.705-1.25a7.808 7.808 0 00-1.829-1A8.975 8.975 0 005.984 5.83c-2.533 2.536-3.33 6.436-1.962 9.764 1.022 2.487-.653 4.246-2.34 6.022-.599.63-1.199 1.259-1.682 1.925l7.62-6.815"></path></symbol>
+<symbol id="i-claude" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z"></path></symbol>
+<symbol id="i-openai" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path d="M9.205 8.658v-2.26c0-.19.072-.333.238-.428l4.543-2.616c.619-.357 1.356-.523 2.117-.523 2.854 0 4.662 2.212 4.662 4.566 0 .167 0 .357-.024.547l-4.71-2.759a.797.797 0 00-.856 0l-5.97 3.473zm10.609 8.8V12.06c0-.333-.143-.57-.429-.737l-5.97-3.473 1.95-1.118a.433.433 0 01.476 0l4.543 2.617c1.309.76 2.189 2.378 2.189 3.948 0 1.808-1.07 3.473-2.76 4.163zM7.802 12.703l-1.95-1.142c-.167-.095-.239-.238-.239-.428V5.899c0-2.545 1.95-4.472 4.591-4.472 1 0 1.927.333 2.712.928L8.23 5.067c-.285.166-.428.404-.428.737v6.898zM12 15.128l-2.795-1.57v-3.33L12 8.658l2.795 1.57v3.33L12 15.128zm1.796 7.23c-1 0-1.927-.332-2.712-.927l4.686-2.712c.285-.166.428-.404.428-.737v-6.898l1.974 1.142c.167.095.238.238.238.428v5.233c0 2.545-1.974 4.472-4.614 4.472zm-5.637-5.303l-4.544-2.617c-1.308-.761-2.188-2.378-2.188-3.948A4.482 4.482 0 014.21 6.327v5.423c0 .333.143.571.428.738l5.947 3.449-1.95 1.118a.432.432 0 01-.476 0zm-.262 3.9c-2.688 0-4.662-2.021-4.662-4.519 0-.19.024-.38.047-.57l4.686 2.71c.286.167.571.167.856 0l5.97-3.448v2.26c0 .19-.07.333-.237.428l-4.543 2.616c-.619.357-1.356.523-2.117.523zm5.899 2.83a5.947 5.947 0 005.827-4.756C22.287 18.339 24 15.84 24 13.296c0-1.665-.713-3.282-1.998-4.448.119-.5.19-.999.19-1.498 0-3.401-2.759-5.947-5.946-5.947-.642 0-1.26.095-1.88.31A5.962 5.962 0 0010.205 0a5.947 5.947 0 00-5.827 4.757C1.713 5.447 0 7.945 0 10.49c0 1.666.713 3.283 1.998 4.448-.119.5-.19 1-.19 1.499 0 3.401 2.759 5.946 5.946 5.946.642 0 1.26-.095 1.88-.309a5.96 5.96 0 004.162 1.713z"></path></symbol>
+</svg>
+<a class="skip" href="#main">Ir para o conteúdo</a>
+
+<header class="bar">
+  <a class="brand" href="#top" aria-label="Orkaro, voltar ao topo"><svg aria-hidden="true"><use href="#mark"/></svg><span>Orkaro</span></a>
+  <nav class="bar__links" aria-label="Principal">
+    <a href="#how">Como funciona</a>
+    <a href="#runs">Execuções reais</a>
+    <a href="#control">Controle</a>
+    <a href="#host">Na sua máquina</a>
+    <a href="#questions">Perguntas</a>
+  </nav>
+  <a class="bar__lang" href="/" hreflang="en" lang="en" aria-label="View in English">EN</a>
+  <a class="btn btn--light bar__cta" href="https://github.com/Orkaro">Seguir no GitHub</a>
+  <button class="bar__menu" popovertarget="menu" aria-label="Abrir menu"><i></i><i></i></button>
+</header>
+<nav id="menu" class="menu" popover aria-label="Menu no celular">
+  <a href="#how">Como funciona</a>
+  <a href="#runs">Execuções reais</a>
+  <a href="#plans">Modelos e planos</a>
+  <a href="#control">Controle</a>
+  <a href="#host">Na sua máquina</a>
+  <a href="#questions">Perguntas</a>
+</nav>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="film">
+    <div class="film__pic">
+      <video id="film" muted autoplay loop playsinline preload="auto" poster="/media/film-poster.jpg" aria-label="Teaser do Orkaro, tocando sem som">
+        <source src="/media/film-720.mp4" type="video/mp4" media="(max-width: 800px)">
+        <source src="/media/film-1080.av1.mp4" type='video/mp4; codecs="av01.0.08M.08"'>
+        <source src="/media/film-1080.mp4" type="video/mp4">
+        <track kind="captions" src="/media/film.pt.vtt" srclang="pt" label="Português">
+        <track kind="captions" src="/media/film.en.vtt" srclang="en" label="English">
+      </video>
+    </div>
+    <button class="film__pause" type="button" data-play="Reproduzir filme" data-pause="Pausar filme" aria-label="Pausar filme"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ic-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="ic-play" d="M8 5v14l11-7z"/></svg></button>
+    <div class="film__time" aria-hidden="true"><i></i></div>
+  </div>
+  <div class="hero__copy">
+    <h1><span>Descreva o trabalho.</span> <span>Um time de agentes de IA faz.</span></h1>
+    <div class="hero__side">
+      <p>O Orkaro transforma uma mensagem de chat em um fluxo de agentes de IA, dá um modelo a cada agente e executa tudo na sua máquina enquanto você acompanha.</p>
+      <div class="row">
+        <button class="btn btn--blue" type="button" data-theatre><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Assistir com som</button>
+        <span class="soon">Em breve</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<dialog class="theatre" id="theatre" aria-label="Teaser do Orkaro, 90 segundos">
+  <form method="dialog"><button class="btn btn--light">Fechar filme</button></form>
+</dialog>
+
+<section class="how" id="how">
+  <div class="how__pin">
+    <div class="how__text">
+      <h2>Uma mensagem vira um time trabalhando</h2>
+      <ol class="steps">
+        <li style="--a:-1;--b:.24"><h3>Você descreve</h3><p>Uma frase no chat basta. Junte arquivos, um repositório ou um prazo, se tiver.</p></li>
+        <li style="--a:.24;--b:.46"><h3>O Orkaro planeja o time</h3><p>Ele define os papéis, quem depende de quem e qual modelo combina com cada função. Você pode editar o plano antes de executar.</p></li>
+        <li style="--a:.46;--b:.76"><h3>Os agentes trabalham em paralelo</h3><p>Cada raciocínio, uso de ferramenta e entrega aparece no canvas, com os tokens e o custo estimado.</p></li>
+        <li style="--a:.76;--b:2"><h3>Você recebe o trabalho pronto</h3><p>Esta página de uma cafeteria saiu da execução que você acabou de acompanhar: 5 minutos e 12 segundos, cerca de US$ 1,13.</p></li>
+      </ol>
+    </div>
+    <div class="stage" role="img" aria-label="Diagrama: um pedido vai para um redator e um diretor de arte ao mesmo tempo, depois para um desenvolvedor front-end, e termina como uma página pronta.">
+      <svg class="wires wires--wide" viewBox="0 0 1000 640" aria-hidden="true">
+        <g class="w"><path pathLength="1" style="--d:.27" d="M225 320C275 320 265 150 315 150"/><path pathLength="1" style="--d:.27" d="M225 320C275 320 265 490 315 490"/><path pathLength="1" style="--d:.33" d="M530 150C590 150 570 320 620 320"/><path pathLength="1" style="--d:.33" d="M530 490C590 490 570 320 620 320"/><path pathLength="1" style="--d:.39" d="M727 385C727 440 780 520 845 520"/></g>
+        <g class="p"><path pathLength="1" style="--d:.46;--l:.12" d="M225 320C275 320 265 150 315 150"/><path pathLength="1" style="--d:.46;--l:.12" d="M225 320C275 320 265 490 315 490"/><path pathLength="1" style="--d:.58;--l:.08" d="M530 150C590 150 570 320 620 320"/><path pathLength="1" style="--d:.6;--l:.08" d="M530 490C590 490 570 320 620 320"/><path pathLength="1" style="--d:.7;--l:.06" d="M727 385C727 440 780 520 845 520"/></g>
+      </svg>
+      <svg class="wires wires--tall" viewBox="0 0 400 560" aria-hidden="true">
+        <g class="w"><path pathLength="1" style="--d:.27" d="M200 85C200 125 100 105 100 145"/><path pathLength="1" style="--d:.27" d="M200 85C200 125 300 105 300 145"/><path pathLength="1" style="--d:.33" d="M100 250C100 295 200 265 200 305"/><path pathLength="1" style="--d:.33" d="M300 250C300 295 200 265 200 305"/><path pathLength="1" style="--d:.39" d="M200 410V465"/></g>
+        <g class="p"><path pathLength="1" style="--d:.46;--l:.12" d="M200 85C200 125 100 105 100 145"/><path pathLength="1" style="--d:.46;--l:.12" d="M200 85C200 125 300 105 300 145"/><path pathLength="1" style="--d:.58;--l:.08" d="M100 250C100 295 200 265 200 305"/><path pathLength="1" style="--d:.6;--l:.08" d="M300 250C300 295 200 265 200 305"/><path pathLength="1" style="--d:.7;--l:.06" d="M200 410V465"/></g>
+      </svg>
+      <div class="node node--trigger" style="--d:.22;--r:.42;--l:.04"><b>Sua mensagem</b><span>Landing page da Lumen</span></div>
+      <div class="node node--writer" style="--d:.28;--r:.48;--l:.1"><b>Redator</b><span><svg><use href="#i-claude"/></svg>Claude Sonnet</span><i></i></div>
+      <div class="node node--art" style="--d:.3;--r:.48;--l:.12"><b>Diretor de arte</b><span><svg><use href="#i-openai"/></svg>GPT</span><i></i></div>
+      <div class="node node--dev" style="--d:.34;--r:.62;--l:.1"><b>Dev front-end</b><span><svg><use href="#i-claude"/></svg>Claude Opus</span><i></i></div>
+      <div class="node node--out" style="--d:.4;--r:.74;--l:.03"><b>Prévia</b><span>index.html</span></div>
+      <div class="meter" aria-hidden="true"><span class="meter__t"></span><span class="meter__c" data-cur="US$ " data-dec=","></span></div>
+      <p class="ask"><span style="--i:0.000">Crie</span> <span style="--i:0.043">a</span> <span style="--i:0.087">landing</span> <span style="--i:0.130">page</span> <span style="--i:0.174">da</span> <span style="--i:0.217">Lumen,</span> <span style="--i:0.261">uma</span> <span style="--i:0.304">cafeteria</span> <span style="--i:0.348">de</span> <span style="--i:0.391">cafés</span> <span style="--i:0.435">especiais:</span> <span style="--i:0.478">visual</span> <span style="--i:0.522">quente</span> <span style="--i:0.565">e</span> <span style="--i:0.609">minimalista,</span> <span style="--i:0.652">com</span> <span style="--i:0.696">cardápio,</span> <span style="--i:0.739">preços</span> <span style="--i:0.783">e</span> <span style="--i:0.826">um</span> <span style="--i:0.870">botão</span> <span style="--i:0.913">de</span> <span style="--i:0.957">reserva.</span></p>
+      <picture><source media="(max-width: 640px)" srcset="/media/lumen-phone.jpg"><img class="deliver" src="/media/lumen.jpg" width="1280" height="800" alt="" loading="lazy"></picture>
+    </div>
+  </div>
+</section>
+
+<section class="runs dark" id="runs">
+  <div class="wrap">
+    <div class="head">
+      <h2>Quatro pedidos e o que voltou</h2>
+      <p>Cada clipe é o produto real depois de uma execução real, com o tempo e o custo estimado dos modelos.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Execuções gravadas">
+      <button role="tab" id="t-site" aria-controls="r-site" aria-selected="true">Site</button>
+      <button role="tab" id="t-security" aria-controls="r-security" aria-selected="false" tabindex="-1">Relatório de segurança</button>
+      <button role="tab" id="t-game" aria-controls="r-game" aria-selected="false" tabindex="-1">Protótipo de jogo</button>
+      <button role="tab" id="t-sales" aria-controls="r-sales" aria-selected="false" tabindex="-1">Material comercial</button>
+    </div>
+    <div class="panels">
+      <article role="tabpanel" id="r-site" aria-labelledby="t-site" tabindex="0">
+        <div class="frame"><video muted loop playsinline preload="none" poster="/media/run-site.jpg" src="/media/run-site.mp4" aria-hidden="true"></video></div>
+        <div class="run__facts"><blockquote>Crie a landing page da Lumen, uma cafeteria de cafés especiais, com cardápio, preços e um botão de reserva que abre um formulário.</blockquote><p>5 min 12 s</p><p>cerca de US$ 1,13</p></div>
+      </article>
+      <article role="tabpanel" id="r-security" aria-labelledby="t-security" tabindex="0" hidden>
+        <div class="frame"><video muted loop playsinline preload="none" poster="/media/run-security.jpg" src="/media/run-security.mp4" aria-hidden="true"></video></div>
+        <div class="run__facts"><blockquote>Faça um levantamento de superfície de ataque do domínio example.com: DNS, TLS, cabeçalhos de segurança e portas comuns, e escreva um relatório de achados com evidências.</blockquote><p>7 min 1 s</p><p>cerca de US$ 1,02</p></div>
+      </article>
+      <article role="tabpanel" id="r-game" aria-labelledby="t-game" tabindex="0" hidden>
+        <div class="frame"><video muted loop playsinline preload="none" poster="/media/run-game.jpg" src="/media/run-game.mp4" aria-hidden="true"></video></div>
+        <div class="run__facts"><blockquote>Crie um protótipo jogável de um jogo de plataforma 2D: um personagem que corre e pula, plataformas, moedas para coletar e um placar.</blockquote><p>11 min 49 s</p><p>cerca de US$ 1,43</p></div>
+      </article>
+      <article role="tabpanel" id="r-sales" aria-labelledby="t-sales" tabindex="0" hidden>
+        <div class="frame"><video muted loop playsinline preload="none" poster="/media/run-sales.jpg" src="/media/run-sales.mp4" aria-hidden="true"></video></div>
+        <div class="run__facts"><blockquote>Monte o material de lançamento de um CRM para pequenas empresas: uma proposta de uma página, três e-mails de prospecção e um roteiro de ligação.</blockquote><p>5 min 8 s</p><p>cerca de US$ 1,46</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="plans" id="plans">
+  <div class="wrap">
+    <div class="head">
+      <h2>Funciona com os planos de IA que você já paga</h2>
+      <p>Conecte os aplicativos oficiais de linha de comando e misture todos no mesmo fluxo. Chaves de API também funcionam, de mais de 35 provedores, assim como modelos locais com Ollama ou LM Studio.</p>
+    </div>
+    <ul class="logos">
+      <li><svg aria-hidden="true"><use href="#i-claudecode"/></svg>Claude Code</li>
+      <li><svg aria-hidden="true"><use href="#i-codex"/></svg>Codex</li>
+      <li><svg aria-hidden="true"><use href="#i-geminicli"/></svg>Gemini CLI</li>
+      <li><svg aria-hidden="true"><use href="#i-githubcopilot"/></svg>GitHub Copilot</li>
+      <li><svg aria-hidden="true"><use href="#i-cursor"/></svg>Cursor Agent</li>
+      <li><svg aria-hidden="true"><use href="#i-opencode"/></svg>OpenCode</li>
+      <li><svg aria-hidden="true"><use href="#i-qwen"/></svg>Qwen Code</li>
+      <li><svg aria-hidden="true"><use href="#i-grok"/></svg>Grok CLI</li>
+    </ul>
+  </div>
+</section>
+
+<section class="control" id="control">
+  <div class="wrap control__grid">
+    <div class="control__text">
+      <h2>Os agentes perguntam antes de enviar, gastar ou apagar</h2>
+      <p>Você vê exatamente o que será feito e decide ali mesmo, ou pelo Telegram, Slack ou Discord. Tudo o que os agentes fazem fora do Orkaro fica em um registro de atividade.</p>
+      <table class="rules">
+        <caption class="vh">Regra padrão para cada tipo de ação</caption>
+        <tr><th scope="row">Enviar e publicar</th><td>Pergunta antes</td></tr>
+        <tr><th scope="row">Gastar e mover dinheiro</th><td>Pergunta antes</td></tr>
+        <tr><th scope="row">Apagar</th><td>Pergunta antes</td></tr>
+        <tr><th scope="row">Criar e atualizar</th><td class="ok">Permite</td></tr>
+      </table>
+    </div>
+    <form class="gate" id="gate">
+      <fieldset>
+        <legend>Um agente quer enviar um e-mail</legend>
+        <dl>
+          <dt>Para</dt><dd>team@client.example</dd>
+          <dt>Assunto</dt><dd>Proposta de lançamento, uma página</dd>
+          <dt>Anexo</dt><dd>proposal.pdf</dd>
+        </dl>
+        <div class="gate__act">
+          <label class="btn btn--blue"><input type="radio" name="gate" value="yes">Aprovar</label>
+          <label class="btn btn--line"><input type="radio" name="gate" value="no">Recusar</label>
+        </div>
+      </fieldset>
+      <div class="gate__log" aria-live="polite">
+        <p class="g-wait">A execução está esperando. Experimente.</p>
+        <p class="g-yes">Aprovado por você. O e-mail sai e a execução continua.</p>
+        <p class="g-no">Recusado por você. Nada foi enviado, e o agente fica sabendo.</p>
+        <button type="reset">Perguntar de novo</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="after" id="after">
+  <div class="wrap">
+    <h2>O projeto continua depois da primeira execução</h2>
+    <div class="bento">
+      <article class="card card--patch">
+        <div class="card__t"><h3>Muda só o que você pediu</h3><p>Peça um ajuste no mesmo chat. Os agentes leem o projeto e gravam só os arquivos que mudaram, com um diff que você pode reverter.</p></div>
+        <pre class="diff" aria-hidden="true"><code><i>src/filters.ts</i>
+<span>  export function due(tasks, range) {</span>
+<span>    if (range === 'today') return today(tasks)</span>
+<ins>+   if (range === 'week') return week(tasks)</ins>
+<span>    return tasks</span>
+<span>  }</span></code></pre>
+      </article>
+      <article class="card card--time">
+        <div class="card__t"><h3>Roda com hora marcada</h3><p>“Todo dia útil às 8h, confira nosso certificado.” Também começa quando uma issue abre ou um arquivo cai na pasta.</p></div>
+        <div class="week" aria-hidden="true"><i class="on">Seg</i><i class="on">Ter</i><i class="on">Qua</i><i class="on">Qui</i><i class="on">Sex</i><i>Sáb</i><i>Dom</i></div>
+      </article>
+      <article class="card card--mem">
+        <div class="card__t"><h3>Lembra do projeto</h3><p>Todos os chats de um projeto dividem o mesmo código e a mesma memória do que foi decidido.</p></div>
+      </article>
+      <article class="card card--check">
+        <div class="card__t"><h3>Abre o app antes de dizer que terminou</h3><p>O Orkaro inicia o que os agentes criaram, clica em tudo em um navegador real, no tamanho de computador e de celular, e guarda as imagens.</p></div>
+        <div class="devices" aria-hidden="true"><img src="/media/lumen.jpg" alt="" loading="lazy" width="1280" height="800"><span><img src="/media/lumen-phone.jpg" alt="" loading="lazy" width="700" height="1400"></span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="host dark" id="host">
+  <div class="wrap host__grid">
+    <div>
+      <h2>Sua máquina, seus dados, suas chaves</h2>
+      <p class="lede">O Orkaro roda no seu computador ou no seu servidor, com Docker ou Node. Só sai o que você envia aos modelos e às ferramentas que conectar.</p>
+    </div>
+    <div class="term" aria-label="Terminal: iniciando o Orkaro com Docker" role="img"><p><b>$</b> docker compose up -d --build</p><p class="out"><i>✓</i> orkaro-data</p><p class="out"><i>✓</i> http://localhost:8787</p><p><b>$</b> <span class="caret"></span></p></div>
+    <dl class="facts">
+      <div><dt>Os dados em um só lugar</dt><dd>Chats, projetos e memória ficam em uma pasta no seu disco. Um comando faz o backup.</dd></div>
+      <div><dt>Chaves criptografadas</dt><dd>Chaves de API e tokens são guardados com AES-256-GCM e nunca voltam para o navegador.</dd></div>
+      <div><dt>Comandos isolados</dt><dd>Por padrão, os agentes executam comandos em um contêiner descartável que só vê uma cópia do projeto.</dd></div>
+      <div><dt>Papéis para a equipe</dt><dd>Leitor, membro, administrador e dono, com registro de quem mudou o quê.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="faq" id="questions">
+  <div class="wrap faq__grid">
+    <h2>Perguntas</h2>
+    <div>
+      <details name="faq" open><summary>Quando posso usar o Orkaro?</summary><p>Em breve. Ainda não há data. As novidades saem primeiro na nossa página do GitHub.</p></details>
+      <details name="faq"><summary>Preciso de uma chave de API?</summary><p>Não. Você pode entrar com um plano como Claude Code ou Codex, ou explorar com o sandbox embutido, que simula os modelos.</p></details>
+      <details name="faq"><summary>Preciso saber programar?</summary><p>Não. Você escreve no chat o que precisa. Se você programa, os arquivos, os diffs e um editor visual do fluxo estão todos lá.</p></details>
+      <details name="faq"><summary>Posso limitar o gasto de uma execução?</summary><p>Sim. Defina limites de tokens, minutos e dólares estimados. A execução que chega ao limite para e guarda o que já terminou.</p></details>
+      <details name="faq"><summary>Minha equipe inteira pode usar?</summary><p>Sim, em uma organização com papéis e links de convite. Organizações usam chaves de API, porque planos como o Claude Code pertencem a uma pessoa.</p></details>
+      <details name="faq"><summary>Posso analisar qualquer site com as ferramentas de segurança?</summary><p>Só sistemas que são seus ou que você tem autorização para testar. As verificações são requisições de rede de verdade.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <canvas id="sea" aria-hidden="true"></canvas>
+  <div class="wrap close__in">
+    <h2>O Orkaro chega em breve</h2>
+    <div class="row"><a class="btn btn--light" href="https://github.com/Orkaro">Seguir no GitHub</a><button class="btn btn--ghost" type="button" data-theatre>Assistir ao filme</button></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot__word" aria-hidden="true">ORKARO</div>
+  <div class="wrap foot__row">
+    <p>© 2026 Orkaro</p>
+    <p>Feito com <button type="button" popovertarget="specs" class="foot__joke">HTML6 e CSS4</button></p>
+    <p>Nomes e logos de produtos são marcas de seus donos.</p>
+    <a href="https://github.com/Orkaro">GitHub</a>
+  </div>
+</footer>
+<div id="specs" class="specs" popover>
+  <h2>HTML6 e CSS4 não existem</h2>
+  <p>Estes existem, e esta página roda com eles, sem framework:</p>
+  <ul><li>animation-timeline</li><li>@property</li><li>view transitions</li><li>popover</li><li>dialog</li><li>details[name]</li><li>:has()</li><li>container units</li><li>color-mix()</li><li>linear()</li><li>@starting-style</li><li>corner-shape</li><li>WebGL</li></ul>
+  <button class="btn btn--blue" popovertarget="specs" popovertargetaction="hide">Fechar</button>
+</div>
+</body>
+</html>

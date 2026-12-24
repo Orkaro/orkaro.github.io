@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://orkaro.com/sitemap.xml

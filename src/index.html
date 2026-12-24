@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="<<en|pt-BR>>">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title><<Orkaro: a team of AI agents from one message|Orkaro: um time de agentes de IA a partir de uma mensagem>></title>
+<meta name="description" content="<<Describe the work in a chat. Orkaro plans a team of AI agents, gives each one a model and runs the workflow while you watch. Coming soon.|Descreva o trabalho em um chat. O Orkaro planeja um time de agentes de IA, dá um modelo a cada um e executa o fluxo enquanto você acompanha. Em breve.>>">
+<meta name="generator" content="HTML6 and CSS4 (neither exists yet)">
+<meta name="theme-color" content="#050609">
+<link rel="canonical" href="https://orkaro.com<</|/pt/>>">
+<link rel="alternate" hreflang="en" href="https://orkaro.com/">
+<link rel="alternate" hreflang="pt-BR" href="https://orkaro.com/pt/">
+<link rel="alternate" hreflang="x-default" href="https://orkaro.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Orkaro">
+<meta property="og:url" content="https://orkaro.com<</|/pt/>>">
+<meta property="og:title" content="<<Describe the work. A team of AI agents does it.|Descreva o trabalho. Um time de agentes de IA faz.>>">
+<meta property="og:description" content="<<Multi-agent workflow orchestration. Coming soon.|Orquestração de fluxos multiagente. Em breve.>>">
+<meta property="og:image" content="https://orkaro.com/media/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/media/film-poster.jpg" as="image">
+<link rel="stylesheet" href="/css/site.css?v=%V%">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/js/site.js?v=%V%" defer></script>
+</head>
+<body>
+%SPRITE%
+<a class="skip" href="#main"><<Skip to content|Ir para o conteúdo>></a>
+
+<header class="bar">
+  <a class="brand" href="#top" aria-label="<<Orkaro, back to top|Orkaro, voltar ao topo>>"><svg aria-hidden="true"><use href="#mark"/></svg><span>Orkaro</span></a>
+  <nav class="bar__links" aria-label="<<Main|Principal>>">
+    <a href="#how"><<How it works|Como funciona>></a>
+    <a href="#runs"><<Real runs|Execuções reais>></a>
+    <a href="#control"><<Control|Controle>></a>
+    <a href="#host"><<Self-hosting|Na sua máquina>></a>
+    <a href="#questions"><<Questions|Perguntas>></a>
+  </nav>
+  <a class="bar__lang" href="<</pt/|/>>" hreflang="<<pt-BR|en>>" lang="<<pt-BR|en>>" aria-label="<<Ver em português|View in English>>"><<PT|EN>></a>
+  <a class="btn btn--light bar__cta" href="https://github.com/Orkaro"><<Follow on GitHub|Seguir no GitHub>></a>
+  <button class="bar__menu" popovertarget="menu" aria-label="<<Open menu|Abrir menu>>"><i></i><i></i></button>
+</header>
+<nav id="menu" class="menu" popover aria-label="<<Mobile menu|Menu no celular>>">
+  <a href="#how"><<How it works|Como funciona>></a>
+  <a href="#runs"><<Real runs|Execuções reais>></a>
+  <a href="#plans"><<Models and plans|Modelos e planos>></a>
+  <a href="#control"><<Control|Controle>></a>
+  <a href="#host"><<Self-hosting|Na sua máquina>></a>
+  <a href="#questions"><<Questions|Perguntas>></a>
+</nav>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="film">
+    <div class="film__pic">
+      <video id="film" muted autoplay loop playsinline preload="auto" poster="/media/film-poster.jpg" aria-label="<<Orkaro teaser, playing without sound|Teaser do Orkaro, tocando sem som>>">
+        <source src="/media/film-720.mp4" type="video/mp4" media="(max-width: 800px)">
+        <source src="/media/film-1080.av1.mp4" type='video/mp4; codecs="av01.0.08M.08"'>
+        <source src="/media/film-1080.mp4" type="video/mp4">
+        <track kind="captions" src="/media/film.<<en|pt>>.vtt" srclang="<<en|pt>>" label="<<English|Português>>">
+        <track kind="captions" src="/media/film.<<pt|en>>.vtt" srclang="<<pt|en>>" label="<<Português|English>>">
+      </video>
+    </div>
+    <button class="film__pause" type="button" data-play="<<Play film|Reproduzir filme>>" data-pause="<<Pause film|Pausar filme>>" aria-label="<<Pause film|Pausar filme>>"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ic-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="ic-play" d="M8 5v14l11-7z"/></svg></button>
+    <div class="film__time" aria-hidden="true"><i></i></div>
+  </div>
+  <div class="hero__copy">
+    <h1><span><<Describe the work.|Descreva o trabalho.>></span> <span><<A team of AI agents does it.|Um time de agentes de IA faz.>></span></h1>
+    <div class="hero__side">
+      <p><<Orkaro turns one chat message into a workflow of AI agents, gives each agent its own model, and runs it on your machine while you watch.|O Orkaro transforma uma mensagem de chat em um fluxo de agentes de IA, dá um modelo a cada agente e executa tudo na sua máquina enquanto você acompanha.>></p>
+      <div class="row">
+        <button class="btn btn--blue" type="button" data-theatre><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><<Watch with sound|Assistir com som>></button>
+        <span class="soon"><<Coming soon|Em breve>></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<dialog class="theatre" id="theatre" aria-label="<<Orkaro teaser, 90 seconds|Teaser do Orkaro, 90 segundos>>">
+  <form method="dialog"><button class="btn btn--light"><<Close film|Fechar filme>></button></form>
+</dialog>
+
+<section class="how" id="how">
+  <div class="how__pin">
+    <div class="how__text">
+      <h2><<One message becomes a working team|Uma mensagem vira um time trabalhando>></h2>
+      <ol class="steps">
+        <li style="--a:-1;--b:.24"><h3><<You describe it|Você descreve>></h3><p><<A sentence in the chat is enough. Add files, a repository or a deadline if you have them.|Uma frase no chat basta. Junte arquivos, um repositório ou um prazo, se tiver.>></p></li>
+        <li style="--a:.24;--b:.46"><h3><<Orkaro plans the team|O Orkaro planeja o time>></h3><p><<It decides the roles, who depends on whom, and which model suits each job. You can edit the plan before it runs.|Ele define os papéis, quem depende de quem e qual modelo combina com cada função. Você pode editar o plano antes de executar.>></p></li>
+        <li style="--a:.46;--b:.76"><h3><<The agents work in parallel|Os agentes trabalham em paralelo>></h3><p><<Every thought, tool call and hand-off shows up on the canvas, with the tokens and the estimated cost.|Cada raciocínio, uso de ferramenta e entrega aparece no canvas, com os tokens e o custo estimado.>></p></li>
+        <li style="--a:.76;--b:2"><h3><<You get the finished thing|Você recebe o trabalho pronto>></h3><p><<This page for a coffee shop came out of the run you just followed: 5 minutes and 12 seconds, about $1.13.|Esta página de uma cafeteria saiu da execução que você acabou de acompanhar: 5 minutos e 12 segundos, cerca de US$ 1,13.>></p></li>
+      </ol>
+    </div>
+    <div class="stage" role="img" aria-label="<<Diagram: a request goes to a writer and an art director at the same time, then to a front-end developer, and ends as a finished web page.|Diagrama: um pedido vai para um redator e um diretor de arte ao mesmo tempo, depois para um desenvolvedor front-end, e termina como uma página pronta.>>">
+      <svg class="wires wires--wide" viewBox="0 0 1000 640" aria-hidden="true">
+        <g class="w"><path pathLength="1" style="--d:.27" d="M225 320C275 320 265 150 315 150"/><path pathLength="1" style="--d:.27" d="M225 320C275 320 265 490 315 490"/><path pathLength="1" style="--d:.33" d="M530 150C590 150 570 320 620 320"/><path pathLength="1" style="--d:.33" d="M530 490C590 490 570 320 620 320"/><path pathLength="1" style="--d:.39" d="M727 385C727 440 780 520 845 520"/></g>
+        <g class="p"><path pathLength="1" style="--d:.46;--l:.12" d="M225 320C275 320 265 150 315 150"/><path pathLength="1" style="--d:.46;--l:.12" d="M225 320C275 320 265 490 315 490"/><path pathLength="1" style="--d:.58;--l:.08" d="M530 150C590 150 570 320 620 320"/><path pathLength="1" style="--d:.6;--l:.08" d="M530 490C590 490 570 320 620 320"/><path pathLength="1" style="--d:.7;--l:.06" d="M727 385C727 440 780 520 845 520"/></g>
+      </svg>
+      <svg class="wires wires--tall" viewBox="0 0 400 560" aria-hidden="true">
+        <g class="w"><path pathLength="1" style="--d:.27" d="M200 85C200 125 100 105 100 145"/><path pathLength="1" style="--d:.27" d="M200 85C200 125 300 105 300 145"/><path pathLength="1" style="--d:.33" d="M100 250C100 295 200 265 200 305"/><path pathLength="1" style="--d:.33" d="M300 250C300 295 200 265 200 305"/><path pathLength="1" style="--d:.39" d="M200 410V465"/></g>
+        <g class="p"><path pathLength="1" style="--d:.46;--l:.12" d="M200 85C200 125 100 105 100 145"/><path pathLength="1" style="--d:.46;--l:.12" d="M200 85C200 125 300 105 300 145"/><path pathLength="1" style="--d:.58;--l:.08" d="M100 250C100 295 200 265 200 305"/><path pathLength="1" style="--d:.6;--l:.08" d="M300 250C300 295 200 265 200 305"/><path pathLength="1" style="--d:.7;--l:.06" d="M200 410V465"/></g>
+      </svg>
+      <div class="node node--trigger" style="--d:.22;--r:.42;--l:.04"><b><<Your message|Sua mensagem>></b><span><<Landing page for Lumen|Landing page da Lumen>></span></div>
+      <div class="node node--writer" style="--d:.28;--r:.48;--l:.1"><b><<Writer|Redator>></b><span><svg><use href="#i-claude"/></svg>Claude Sonnet</span><i></i></div>
+      <div class="node node--art" style="--d:.3;--r:.48;--l:.12"><b><<Art director|Diretor de arte>></b><span><svg><use href="#i-openai"/></svg>GPT</span><i></i></div>
+      <div class="node node--dev" style="--d:.34;--r:.62;--l:.1"><b><<Front-end developer|Dev front-end>></b><span><svg><use href="#i-claude"/></svg>Claude Opus</span><i></i></div>
+      <div class="node node--out" style="--d:.4;--r:.74;--l:.03"><b><<Preview|Prévia>></b><span>index.html</span></div>
+      <div class="meter" aria-hidden="true"><span class="meter__t"></span><span class="meter__c" data-cur="<<$|US$ >>" data-dec="<<.|,>>"></span></div>
+      <p class="ask">%ASK%</p>
+      <picture><source media="(max-width: 640px)" srcset="/media/lumen-phone.jpg"><img class="deliver" src="/media/lumen.jpg" width="1280" height="800" alt="" loading="lazy"></picture>
+    </div>
+  </div>
+</section>
+
+<section class="runs dark" id="runs">
+  <div class="wrap">
+    <div class="head">
+      <h2><<Four requests and what came back|Quatro pedidos e o que voltou>></h2>
+      <p><<Each clip is the real product after a real run, with its time and estimated model cost. The requests were made in Portuguese, so the results are too.|Cada clipe é o produto real depois de uma execução real, com o tempo e o custo estimado dos modelos.>></p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="<<Recorded runs|Execuções gravadas>>">
+      <button role="tab" id="t-site" aria-controls="r-site" aria-selected="true"><<Website|Site>></button>
+      <button role="tab" id="t-security" aria-controls="r-security" aria-selected="false" tabindex="-1"><<Security report|Relatório de segurança>></button>
+      <button role="tab" id="t-game" aria-controls="r-game" aria-selected="false" tabindex="-1"><<Game prototype|Protótipo de jogo>></button>
+      <button role="tab" id="t-sales" aria-controls="r-sales" aria-selected="false" tabindex="-1"><<Sales kit|Material comercial>></button>
+    </div>
+    <div class="panels">
+      %RUN site|5 min 12 s|1.13|Create a landing page for Lumen, a specialty coffee shop, with a menu, prices and a booking button that opens a form.|Crie a landing page da Lumen, uma cafeteria de cafés especiais, com cardápio, preços e um botão de reserva que abre um formulário.%
+      %RUN security|7 min 1 s|1.02|Survey the attack surface of example.com: DNS, TLS, security headers and common ports. Write a findings report with evidence.|Faça um levantamento de superfície de ataque do domínio example.com: DNS, TLS, cabeçalhos de segurança e portas comuns, e escreva um relatório de achados com evidências.%
+      %RUN game|11 min 49 s|1.43|Build a playable 2D platform game prototype: a character that runs and jumps, platforms, coins to collect and a score.|Crie um protótipo jogável de um jogo de plataforma 2D: um personagem que corre e pula, plataformas, moedas para coletar e um placar.%
+      %RUN sales|5 min 8 s|1.46|Prepare the launch material for a small-business CRM: a one-page proposal, three outreach emails and a call script.|Monte o material de lançamento de um CRM para pequenas empresas: uma proposta de uma página, três e-mails de prospecção e um roteiro de ligação.%
+    </div>
+  </div>
+</section>
+
+<section class="plans" id="plans">
+  <div class="wrap">
+    <div class="head">
+      <h2><<Works with the AI plans you already pay for|Funciona com os planos de IA que você já paga>></h2>
+      <p><<Connect the official command-line apps and mix them in one workflow. API keys work too, from more than 35 providers, and so do local models through Ollama or LM Studio.|Conecte os aplicativos oficiais de linha de comando e misture todos no mesmo fluxo. Chaves de API também funcionam, de mais de 35 provedores, assim como modelos locais com Ollama ou LM Studio.>></p>
+    </div>
+    <ul class="logos">
+      <li><svg aria-hidden="true"><use href="#i-claudecode"/></svg>Claude Code</li>
+      <li><svg aria-hidden="true"><use href="#i-codex"/></svg>Codex</li>
+      <li><svg aria-hidden="true"><use href="#i-geminicli"/></svg>Gemini CLI</li>
+      <li><svg aria-hidden="true"><use href="#i-githubcopilot"/></svg>GitHub Copilot</li>
+      <li><svg aria-hidden="true"><use href="#i-cursor"/></svg>Cursor Agent</li>
+      <li><svg aria-hidden="true"><use href="#i-opencode"/></svg>OpenCode</li>
+      <li><svg aria-hidden="true"><use href="#i-qwen"/></svg>Qwen Code</li>
+      <li><svg aria-hidden="true"><use href="#i-grok"/></svg>Grok CLI</li>
+    </ul>
+  </div>
+</section>
+
+<section class="control" id="control">
+  <div class="wrap control__grid">
+    <div class="control__text">
+      <h2><<Agents ask before they send, spend or delete|Os agentes perguntam antes de enviar, gastar ou apagar>></h2>
+      <p><<You see exactly what will be done and decide there, or from Telegram, Slack or Discord. Everything agents do outside Orkaro stays in an activity log.|Você vê exatamente o que será feito e decide ali mesmo, ou pelo Telegram, Slack ou Discord. Tudo o que os agentes fazem fora do Orkaro fica em um registro de atividade.>></p>
+      <table class="rules">
+        <caption class="vh"><<Default rule for each kind of action|Regra padrão para cada tipo de ação>></caption>
+        <tr><th scope="row"><<Send and publish|Enviar e publicar>></th><td><<Ask first|Pergunta antes>></td></tr>
+        <tr><th scope="row"><<Spend and move money|Gastar e mover dinheiro>></th><td><<Ask first|Pergunta antes>></td></tr>
+        <tr><th scope="row"><<Delete|Apagar>></th><td><<Ask first|Pergunta antes>></td></tr>
+        <tr><th scope="row"><<Create and update|Criar e atualizar>></th><td class="ok"><<Allow|Permite>></td></tr>
+      </table>
+    </div>
+    <form class="gate" id="gate">
+      <fieldset>
+        <legend><<An agent wants to send an email|Um agente quer enviar um e-mail>></legend>
+        <dl>
+          <dt><<To|Para>></dt><dd>team@client.example</dd>
+          <dt><<Subject|Assunto>></dt><dd><<Launch proposal, one page|Proposta de lançamento, uma página>></dd>
+          <dt><<Attached|Anexo>></dt><dd>proposal.pdf</dd>
+        </dl>
+        <div class="gate__act">
+          <label class="btn btn--blue"><input type="radio" name="gate" value="yes"><<Approve|Aprovar>></label>
+          <label class="btn btn--line"><input type="radio" name="gate" value="no"><<Decline|Recusar>></label>
+        </div>
+      </fieldset>
+      <div class="gate__log" aria-live="polite">
+        <p class="g-wait"><<The run is waiting. Try it.|A execução está esperando. Experimente.>></p>
+        <p class="g-yes"><<Approved by you. The email goes out and the run continues.|Aprovado por você. O e-mail sai e a execução continua.>></p>
+        <p class="g-no"><<Declined by you. Nothing was sent, and the agent knows why.|Recusado por você. Nada foi enviado, e o agente fica sabendo.>></p>
+        <button type="reset"><<Ask again|Perguntar de novo>></button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="after" id="after">
+  <div class="wrap">
+    <h2><<The project keeps going after the first run|O projeto continua depois da primeira execução>></h2>
+    <div class="bento">
+      <article class="card card--patch">
+        <div class="card__t"><h3><<Changes only what you ask|Muda só o que você pediu>></h3><p><<Ask for a fix in the same chat. Agents read the project and write back only the files they change, with a diff you can revert.|Peça um ajuste no mesmo chat. Os agentes leem o projeto e gravam só os arquivos que mudaram, com um diff que você pode reverter.>></p></div>
+        <pre class="diff" aria-hidden="true"><code><i>src/filters.ts</i>
+<span>  export function due(tasks, range) {</span>
+<span>    if (range === 'today') return today(tasks)</span>
+<ins>+   if (range === 'week') return week(tasks)</ins>
+<span>    return tasks</span>
+<span>  }</span></code></pre>
+      </article>
+      <article class="card card--time">
+        <div class="card__t"><h3><<Runs on a schedule|Roda com hora marcada>></h3><p><<“Every weekday at 8:00, check our certificate.” It also starts when an issue opens or a file lands in a folder.|“Todo dia útil às 8h, confira nosso certificado.” Também começa quando uma issue abre ou um arquivo cai na pasta.>></p></div>
+        <div class="week" aria-hidden="true"><<<i class="on">Mon</i><i class="on">Tue</i><i class="on">Wed</i><i class="on">Thu</i><i class="on">Fri</i><i>Sat</i><i>Sun</i>|<i class="on">Seg</i><i class="on">Ter</i><i class="on">Qua</i><i class="on">Qui</i><i class="on">Sex</i><i>Sáb</i><i>Dom</i>>></div>
+      </article>
+      <article class="card card--mem">
+        <div class="card__t"><h3><<Remembers the project|Lembra do projeto>></h3><p><<Every chat in a project shares one codebase and one memory of what was decided.|Todos os chats de um projeto dividem o mesmo código e a mesma memória do que foi decidido.>></p></div>
+      </article>
+      <article class="card card--check">
+        <div class="card__t"><h3><<Opens the app before calling it done|Abre o app antes de dizer que terminou>></h3><p><<Orkaro starts what the agents built, clicks through it in a real browser at desktop and phone size, and keeps the screenshots.|O Orkaro inicia o que os agentes criaram, clica em tudo em um navegador real, no tamanho de computador e de celular, e guarda as imagens.>></p></div>
+        <div class="devices" aria-hidden="true"><img src="/media/lumen.jpg" alt="" loading="lazy" width="1280" height="800"><span><img src="/media/lumen-phone.jpg" alt="" loading="lazy" width="700" height="1400"></span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="host dark" id="host">
+  <div class="wrap host__grid">
+    <div>
+      <h2><<Your machine, your data, your keys|Sua máquina, seus dados, suas chaves>></h2>
+      <p class="lede"><<Orkaro runs on your computer or your own server, with Docker or Node. What leaves is what you send to the models and tools you connect.|O Orkaro roda no seu computador ou no seu servidor, com Docker ou Node. Só sai o que você envia aos modelos e às ferramentas que conectar.>></p>
+    </div>
+    <div class="term" aria-label="<<Terminal: starting Orkaro with Docker|Terminal: iniciando o Orkaro com Docker>>" role="img"><p><b>$</b> docker compose up -d --build</p><p class="out"><i>✓</i> orkaro-data</p><p class="out"><i>✓</i> http://localhost:8787</p><p><b>$</b> <span class="caret"></span></p></div>
+    <dl class="facts">
+      <div><dt><<One place for the data|Os dados em um só lugar>></dt><dd><<Chats, projects and memory live in one folder on your disk. One command backs it up.|Chats, projetos e memória ficam em uma pasta no seu disco. Um comando faz o backup.>></dd></div>
+      <div><dt><<Encrypted keys|Chaves criptografadas>></dt><dd><<API keys and tokens are stored with AES-256-GCM and never sent back to the browser.|Chaves de API e tokens são guardados com AES-256-GCM e nunca voltam para o navegador.>></dd></div>
+      <div><dt><<Commands in a sandbox|Comandos isolados>></dt><dd><<By default, agents run commands in a throwaway container that sees only a copy of the project.|Por padrão, os agentes executam comandos em um contêiner descartável que só vê uma cópia do projeto.>></dd></div>
+      <div><dt><<Roles for a team|Papéis para a equipe>></dt><dd><<Viewer, member, admin and owner, with a record of who changed what.|Leitor, membro, administrador e dono, com registro de quem mudou o quê.>></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="faq" id="questions">
+  <div class="wrap faq__grid">
+    <h2><<Questions|Perguntas>></h2>
+    <div>
+      <details name="faq" open><summary><<When can I use Orkaro?|Quando posso usar o Orkaro?>></summary><p><<Soon. There is no date yet. News will come out on our GitHub page first.|Em breve. Ainda não há data. As novidades saem primeiro na nossa página do GitHub.>></p></details>
+      <details name="faq"><summary><<Do I need an API key?|Preciso de uma chave de API?>></summary><p><<No. You can sign in with a plan such as Claude Code or Codex, or explore with the built-in sandbox, which simulates the models.|Não. Você pode entrar com um plano como Claude Code ou Codex, ou explorar com o sandbox embutido, que simula os modelos.>></p></details>
+      <details name="faq"><summary><<Do I need to write code?|Preciso saber programar?>></summary><p><<No. You write what you need in the chat. If you do code, the files, the diffs and a visual editor for the workflow are all there.|Não. Você escreve no chat o que precisa. Se você programa, os arquivos, os diffs e um editor visual do fluxo estão todos lá.>></p></details>
+      <details name="faq"><summary><<Can I limit what a run spends?|Posso limitar o gasto de uma execução?>></summary><p><<Yes. Set limits for tokens, minutes and estimated dollars. A run that reaches one stops and keeps what it finished.|Sim. Defina limites de tokens, minutos e dólares estimados. A execução que chega ao limite para e guarda o que já terminou.>></p></details>
+      <details name="faq"><summary><<Can my whole team use it?|Minha equipe inteira pode usar?>></summary><p><<Yes, in an organization with roles and invitation links. Organizations use API keys, because plans such as Claude Code belong to one person.|Sim, em uma organização com papéis e links de convite. Organizações usam chaves de API, porque planos como o Claude Code pertencem a uma pessoa.>></p></details>
+      <details name="faq"><summary><<Can I scan any website with the security tools?|Posso analisar qualquer site com as ferramentas de segurança?>></summary><p><<Only systems you own or are authorised to test. The checks are real network requests.|Só sistemas que são seus ou que você tem autorização para testar. As verificações são requisições de rede de verdade.>></p></details>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <canvas id="sea" aria-hidden="true"></canvas>
+  <div class="wrap close__in">
+    <h2><<Orkaro is coming soon|O Orkaro chega em breve>></h2>
+    <div class="row"><a class="btn btn--light" href="https://github.com/Orkaro"><<Follow on GitHub|Seguir no GitHub>></a><button class="btn btn--ghost" type="button" data-theatre><<Watch the film|Assistir ao filme>></button></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot__word" aria-hidden="true">ORKARO</div>
+  <div class="wrap foot__row">
+    <p>© 2026 Orkaro</p>
+    <p><<Built with|Feito com>> <button type="button" popovertarget="specs" class="foot__joke"><<HTML6 and CSS4|HTML6 e CSS4>></button></p>
+    <p><<Product names and logos are trademarks of their owners.|Nomes e logos de produtos são marcas de seus donos.>></p>
+    <a href="https://github.com/Orkaro">GitHub</a>
+  </div>
+</footer>
+<div id="specs" class="specs" popover>
+  <h2><<HTML6 and CSS4 do not exist|HTML6 e CSS4 não existem>></h2>
+  <p><<These do, and this page runs on them with no framework:|Estes existem, e esta página roda com eles, sem framework:>></p>
+  <ul><li>animation-timeline</li><li>@property</li><li>view transitions</li><li>popover</li><li>dialog</li><li>details[name]</li><li>:has()</li><li>container units</li><li>color-mix()</li><li>linear()</li><li>@starting-style</li><li>corner-shape</li><li>WebGL</li></ul>
+  <button class="btn btn--blue" popovertarget="specs" popovertargetaction="hide"><<Close|Fechar>></button>
+</div>
+</body>
+</html>

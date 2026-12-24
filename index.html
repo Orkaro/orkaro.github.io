@@ -22,9 +22,9 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/media/film-poster.jpg" as="image">
-<link rel="stylesheet" href="/css/site.css?v=0ffe4fe5">
+<link rel="stylesheet" href="/css/site.css?v=1a137e3a">
 <script>document.documentElement.classList.add('js')</script>
-<script src="/js/site.js?v=0ffe4fe5" defer></script>
+<script src="/js/site.js?v=1a137e3a" defer></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="4.5 4.5 23 23"><path fill="currentColor" d="M10.80 26.26L10.98 25.77L11.39 24.55L11.82 23.32L12.25 22.09L12.71 20.85L13.19 19.61L13.71 18.38L14.26 17.15L14.87 15.93L15.52 14.72L16.24 13.52L17.03 12.34L17.89 11.18L18.83 10.04L19.86 8.93L20.60 8.20L20.56 8.58L20.44 9.73L20.36 10.89L20.31 12.06L20.29 13.24L20.30 14.42L20.35 15.62L20.44 16.81L20.56 18.02L20.73 19.22L20.94 20.43L21.19 21.64L21.48 22.84L21.82 24.05L22.21 25.26L22.41 25.55A11.5 11.5 0 1 0 10.80 26.26Z"/></symbol></svg><svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -48,18 +48,19 @@
     <a href="#runs">Real runs</a>
     <a href="#control">Control</a>
     <a href="#host">Self-hosting</a>
+    <a href="#pricing">Pricing</a>
     <a href="#questions">Questions</a>
   </nav>
   <a class="bar__lang" href="/pt/" hreflang="pt-BR" lang="pt-BR" aria-label="Ver em português">PT</a>
-  <a class="btn btn--light bar__cta" href="https://github.com/Orkaro">Follow on GitHub</a>
   <button class="bar__menu" popovertarget="menu" aria-label="Open menu"><i></i><i></i></button>
 </header>
 <nav id="menu" class="menu" popover aria-label="Mobile menu">
   <a href="#how">How it works</a>
   <a href="#runs">Real runs</a>
-  <a href="#plans">Models and plans</a>
+  <a href="#plans">Compatible models</a>
   <a href="#control">Control</a>
   <a href="#host">Self-hosting</a>
+  <a href="#pricing">Pricing</a>
   <a href="#questions">Questions</a>
 </nav>
 
@@ -259,11 +260,41 @@
   </div>
 </section>
 
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="head">
+      <h2>Free to start, in the cloud or on your server</h2>
+      <div>
+        <p>These are the planned prices and may change before launch. Model usage is billed by your AI provider.</p>
+        <fieldset class="bill"><legend class="vh">Billing period</legend><label><input type="radio" name="bill" value="m" checked>Monthly</label><label><input type="radio" name="bill" value="y">Yearly, 20% off</label></fieldset>
+      </div>
+    </div>
+    <div class="offer">
+      <div class="offer__t"><h3>Cloud</h3><p>We host it. You open the browser and start.</p><span class="pill">Coming soon</span></div>
+      <div class="tiers">
+        <article class="tier "><h4>Free</h4><p class="tier__p">$0 <span>no card needed</span></p><p class="tier__d">To try it on your own</p><ul><li>1 person</li><li>3 projects</li><li>1 run at a time</li><li>Your own API keys</li></ul></article>
+        <article class="tier tier--blue"><h4>Pro</h4><p class="tier__p by-m">$20 <span>per month</span></p><p class="tier__p by-y">$16 <span>per month<br>$192 billed yearly</span></p><p class="tier__d">For daily work</p><ul><li>Everything in Free</li><li>Unlimited projects</li><li>3 runs at once</li><li>Schedules, events and webhooks</li><li>API and command line</li></ul></article>
+        <article class="tier "><h4>Team</h4><p class="tier__p by-m">$30 <span>per person, per month</span></p><p class="tier__p by-y">$24 <span>per person, per month<br>$288 per person billed yearly</span></p><p class="tier__d">For people who share projects</p><ul><li>Everything in Pro</li><li>10 runs at once</li><li>Roles and invitation links</li><li>Shared providers and budgets</li><li>Activity log with CSV export</li></ul></article>
+        <article class="tier "><h4>Enterprise</h4><p class="tier__p">Custom <span>yearly contract</span></p><p class="tier__d">For data that cannot be shared</p><ul><li>Everything in Team</li><li>Your own server and database</li><li>Your own encryption key</li><li>Run limits set with you</li><li>Priority support</li></ul></article>
+      </div>
+    </div>
+    <div class="offer">
+      <div class="offer__t"><h3>Self-host</h3><p>You run it on your computer or server.</p><span class="pill">Coming soon</span></div>
+      <div class="tiers">
+        <article class="tier tier--wide"><h4>Community</h4><p class="tier__p">$0 <span>no time limit</span></p><p class="tier__d">The complete product, on your machine</p><ul><li>Unlimited people and projects</li><li>Your AI plans and API keys</li><li>Local models with Ollama</li><li>Organizations, roles and budgets</li><li>Schedules, events and webhooks</li><li>Backup in one command</li></ul></article>
+        <article class="tier "><h4>Business</h4><p class="tier__p by-m">$100 <span>per server, per month</span></p><p class="tier__p by-y">$80 <span>per server, per month<br>$960 per server billed yearly</span></p><p class="tier__d">For companies that depend on it</p><ul><li>Everything in Community</li><li>Priority support</li><li>Help with setup and updates</li></ul></article>
+        <article class="tier "><h4>Commercial license</h4><p class="tier__p">Custom <span>yearly contract</span></p><p class="tier__d">For building on Orkaro</p><ul><li>Everything in Business</li><li>Use inside a closed-source product</li><li>Offer it as your own service</li></ul></article>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="faq" id="questions">
   <div class="wrap faq__grid">
     <h2>Questions</h2>
     <div>
-      <details name="faq" open><summary>When can I use Orkaro?</summary><p>Soon. There is no date yet. News will come out on our GitHub page first.</p></details>
+      <details name="faq" open><summary>When can I use Orkaro?</summary><p>Soon. There is no date yet.</p></details>
+      <details name="faq"><summary>Are the AI models included in the price?</summary><p>No. You connect your own API keys, and the provider bills you for what the models use. On your own machine you can also use plans you already pay for, such as Claude Code or Codex.</p></details>
       <details name="faq"><summary>Do I need an API key?</summary><p>No. You can sign in with a plan such as Claude Code or Codex, or explore with the built-in sandbox, which simulates the models.</p></details>
       <details name="faq"><summary>Do I need to write code?</summary><p>No. You write what you need in the chat. If you do code, the files, the diffs and a visual editor for the workflow are all there.</p></details>
       <details name="faq"><summary>Can I limit what a run spends?</summary><p>Yes. Set limits for tokens, minutes and estimated dollars. A run that reaches one stops and keeps what it finished.</p></details>
@@ -277,7 +308,7 @@
   <canvas id="sea" aria-hidden="true"></canvas>
   <div class="wrap close__in">
     <h2>Orkaro is coming soon</h2>
-    <div class="row"><a class="btn btn--light" href="https://github.com/Orkaro">Follow on GitHub</a><button class="btn btn--ghost" type="button" data-theatre>Watch the film</button></div>
+    <div class="row"><a class="btn btn--light" href="#pricing">See the plans</a><button class="btn btn--ghost" type="button" data-theatre>Watch the film</button></div>
   </div>
 </section>
 </main>
@@ -288,7 +319,6 @@
     <p>© 2026 Orkaro</p>
     <p>Built with <button type="button" popovertarget="specs" class="foot__joke">HTML6 and CSS4</button></p>
     <p>Product names and logos are trademarks of their owners.</p>
-    <a href="https://github.com/Orkaro">GitHub</a>
   </div>
 </footer>
 <div id="specs" class="specs" popover>

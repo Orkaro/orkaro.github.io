@@ -22,9 +22,9 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/media/film-poster.jpg" as="image">
-<link rel="stylesheet" href="/css/site.css?v=0ffe4fe5">
+<link rel="stylesheet" href="/css/site.css?v=1a137e3a">
 <script>document.documentElement.classList.add('js')</script>
-<script src="/js/site.js?v=0ffe4fe5" defer></script>
+<script src="/js/site.js?v=1a137e3a" defer></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="4.5 4.5 23 23"><path fill="currentColor" d="M10.80 26.26L10.98 25.77L11.39 24.55L11.82 23.32L12.25 22.09L12.71 20.85L13.19 19.61L13.71 18.38L14.26 17.15L14.87 15.93L15.52 14.72L16.24 13.52L17.03 12.34L17.89 11.18L18.83 10.04L19.86 8.93L20.60 8.20L20.56 8.58L20.44 9.73L20.36 10.89L20.31 12.06L20.29 13.24L20.30 14.42L20.35 15.62L20.44 16.81L20.56 18.02L20.73 19.22L20.94 20.43L21.19 21.64L21.48 22.84L21.82 24.05L22.21 25.26L22.41 25.55A11.5 11.5 0 1 0 10.80 26.26Z"/></symbol></svg><svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -48,18 +48,19 @@
     <a href="#runs">Execuções reais</a>
     <a href="#control">Controle</a>
     <a href="#host">Na sua máquina</a>
+    <a href="#pricing">Preços</a>
     <a href="#questions">Perguntas</a>
   </nav>
   <a class="bar__lang" href="/" hreflang="en" lang="en" aria-label="View in English">EN</a>
-  <a class="btn btn--light bar__cta" href="https://github.com/Orkaro">Seguir no GitHub</a>
   <button class="bar__menu" popovertarget="menu" aria-label="Abrir menu"><i></i><i></i></button>
 </header>
 <nav id="menu" class="menu" popover aria-label="Menu no celular">
   <a href="#how">Como funciona</a>
   <a href="#runs">Execuções reais</a>
-  <a href="#plans">Modelos e planos</a>
+  <a href="#plans">Modelos compatíveis</a>
   <a href="#control">Controle</a>
   <a href="#host">Na sua máquina</a>
+  <a href="#pricing">Preços</a>
   <a href="#questions">Perguntas</a>
 </nav>
 
@@ -259,11 +260,41 @@
   </div>
 </section>
 
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="head">
+      <h2>Comece grátis, na nuvem ou no seu servidor</h2>
+      <div>
+        <p>Estes são os preços previstos e podem mudar até o lançamento. O uso dos modelos é cobrado pelo seu provedor de IA.</p>
+        <fieldset class="bill"><legend class="vh">Período de cobrança</legend><label><input type="radio" name="bill" value="m" checked>Mensal</label><label><input type="radio" name="bill" value="y">Anual, 20% a menos</label></fieldset>
+      </div>
+    </div>
+    <div class="offer">
+      <div class="offer__t"><h3>Cloud</h3><p>Nós hospedamos. Você abre o navegador e começa.</p><span class="pill">Em breve</span></div>
+      <div class="tiers">
+        <article class="tier "><h4>Free</h4><p class="tier__p">US$ 0 <span>sem cartão</span></p><p class="tier__d">Para experimentar</p><ul><li>1 pessoa</li><li>3 projetos</li><li>1 execução por vez</li><li>Suas próprias chaves de API</li></ul></article>
+        <article class="tier tier--blue"><h4>Pro</h4><p class="tier__p by-m">US$ 20 <span>por mês</span></p><p class="tier__p by-y">US$ 16 <span>por mês<br>US$ 192 cobrados por ano</span></p><p class="tier__d">Para o dia a dia</p><ul><li>Tudo do Free</li><li>Projetos ilimitados</li><li>3 execuções ao mesmo tempo</li><li>Agendamentos, eventos e webhooks</li><li>API e linha de comando</li></ul></article>
+        <article class="tier "><h4>Team</h4><p class="tier__p by-m">US$ 30 <span>por pessoa, por mês</span></p><p class="tier__p by-y">US$ 24 <span>por pessoa, por mês<br>US$ 288 por pessoa cobrados por ano</span></p><p class="tier__d">Para quem divide projetos</p><ul><li>Tudo do Pro</li><li>10 execuções ao mesmo tempo</li><li>Papéis e links de convite</li><li>Provedores e orçamentos da equipe</li><li>Registro de atividade em CSV</li></ul></article>
+        <article class="tier "><h4>Enterprise</h4><p class="tier__p">Sob medida <span>contrato anual</span></p><p class="tier__d">Para dados que não se misturam</p><ul><li>Tudo do Team</li><li>Servidor e banco só seus</li><li>Chave de criptografia só sua</li><li>Limites definidos com você</li><li>Suporte prioritário</li></ul></article>
+      </div>
+    </div>
+    <div class="offer">
+      <div class="offer__t"><h3>Self-host</h3><p>Você roda no seu computador ou servidor.</p><span class="pill">Em breve</span></div>
+      <div class="tiers">
+        <article class="tier tier--wide"><h4>Community</h4><p class="tier__p">US$ 0 <span>sem prazo</span></p><p class="tier__d">O produto completo, na sua máquina</p><ul><li>Pessoas e projetos ilimitados</li><li>Seus planos de IA e chaves de API</li><li>Modelos locais com Ollama</li><li>Organizações, papéis e orçamentos</li><li>Agendamentos, eventos e webhooks</li><li>Backup em um comando</li></ul></article>
+        <article class="tier "><h4>Business</h4><p class="tier__p by-m">US$ 100 <span>por servidor, por mês</span></p><p class="tier__p by-y">US$ 80 <span>por servidor, por mês<br>US$ 960 por servidor cobrados por ano</span></p><p class="tier__d">Para empresas que dependem dele</p><ul><li>Tudo do Community</li><li>Suporte prioritário</li><li>Ajuda na instalação e nas atualizações</li></ul></article>
+        <article class="tier "><h4>Licença comercial</h4><p class="tier__p">Sob medida <span>contrato anual</span></p><p class="tier__d">Para construir sobre o Orkaro</p><ul><li>Tudo do Business</li><li>Uso em produto de código fechado</li><li>Oferta como serviço seu</li></ul></article>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="faq" id="questions">
   <div class="wrap faq__grid">
     <h2>Perguntas</h2>
     <div>
-      <details name="faq" open><summary>Quando posso usar o Orkaro?</summary><p>Em breve. Ainda não há data. As novidades saem primeiro na nossa página do GitHub.</p></details>
+      <details name="faq" open><summary>Quando posso usar o Orkaro?</summary><p>Em breve. Ainda não há data.</p></details>
+      <details name="faq"><summary>Os modelos de IA estão incluídos no preço?</summary><p>Não. Você conecta suas chaves de API, e o provedor cobra pelo uso dos modelos. Na sua máquina, também dá para usar planos que você já paga, como Claude Code ou Codex.</p></details>
       <details name="faq"><summary>Preciso de uma chave de API?</summary><p>Não. Você pode entrar com um plano como Claude Code ou Codex, ou explorar com o sandbox embutido, que simula os modelos.</p></details>
       <details name="faq"><summary>Preciso saber programar?</summary><p>Não. Você escreve no chat o que precisa. Se você programa, os arquivos, os diffs e um editor visual do fluxo estão todos lá.</p></details>
       <details name="faq"><summary>Posso limitar o gasto de uma execução?</summary><p>Sim. Defina limites de tokens, minutos e dólares estimados. A execução que chega ao limite para e guarda o que já terminou.</p></details>
@@ -277,7 +308,7 @@
   <canvas id="sea" aria-hidden="true"></canvas>
   <div class="wrap close__in">
     <h2>O Orkaro chega em breve</h2>
-    <div class="row"><a class="btn btn--light" href="https://github.com/Orkaro">Seguir no GitHub</a><button class="btn btn--ghost" type="button" data-theatre>Assistir ao filme</button></div>
+    <div class="row"><a class="btn btn--light" href="#pricing">Ver os planos</a><button class="btn btn--ghost" type="button" data-theatre>Assistir ao filme</button></div>
   </div>
 </section>
 </main>
@@ -288,7 +319,6 @@
     <p>© 2026 Orkaro</p>
     <p>Feito com <button type="button" popovertarget="specs" class="foot__joke">HTML6 e CSS4</button></p>
     <p>Nomes e logos de produtos são marcas de seus donos.</p>
-    <a href="https://github.com/Orkaro">GitHub</a>
   </div>
 </footer>
 <div id="specs" class="specs" popover>

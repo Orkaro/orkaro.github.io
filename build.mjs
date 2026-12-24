@@ -2,7 +2,7 @@
 // Text pairs are written as <<English|Português>>. "@/" is the root of the page's language.
 import { readFileSync as read, writeFileSync as write, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { header, footer, partial, vis, ui, arrow } from './src/parts.mjs';
+import { header, footer, partial, vis, ui, arrow, words as text } from './src/parts.mjs';
 import { pages, postCards } from './src/pages.mjs';
 
 const markPath = read('src/mark.txt', 'utf8').trim();
@@ -20,7 +20,7 @@ const render = (page, lang) => {
   const pick = (en, pt) => (lang === 'en' ? en : pt);
   const base = pick('/', '/pt/'), words = ask[lang].split(' ');
   const tokens = {
-    BODY: page.body, HEADER: header(page.path), FOOTER: footer(), PRICING: partial('pricing'), FAQ: partial('faq'), CLOSE: partial('close'), LOGOS: partial('logos'), POSTS: postCards(),
+    ...text, BODY: page.body, HEADER: header(page.path), FOOTER: footer(), PRICING: partial('pricing'), FAQ: partial('faq'), CLOSE: partial('close'), LOGOS: partial('logos'), POSTS: postCards(),
     'V-DELIVERY': vis('light', ui.contract()), 'V-GATE': vis('blue', ui.gate()), 'V-MODELS': vis('ink', ui.models()), 'V-SCHEDULE': vis('blue', ui.schedule()),
     ARROW: arrow, TITLE: page.path === 'runs/' || !page.title ? `${page.title} | Orkaro` : /Orkaro/.test(page.title) ? page.title : `${page.title} | Orkaro`,
     DESC: page.desc, URL: site + base + page.path, PATH: page.path, CLS: page.cls || '', OTHER: pick('/pt/', '/') + page.path, V: version,

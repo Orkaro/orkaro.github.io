@@ -1,10 +1,11 @@
 // Every page except the home. Each one is { path, title, desc, body }.
-import { _, vis, win, clip, ui, arrow, partial } from './parts.mjs';
+import { _, vis, win, clip, ui, arrow, partial, start } from './parts.mjs';
+import { release } from './release.mjs';
 
 const more = (href, text) => `<a class="more" href="@/${href}">${text}${arrow}</a>`;
 const film = `<a class="btn btn--blue" href="@/#film">${_('Watch the film', 'Ver o filme')}</a>`;
 const plans = `<a class="btn btn--line" href="@/pricing/">${_('See the plans', 'Ver os planos')}</a>`;
-const soon = `<span class="soon">${_('Coming soon', 'Em breve')}</span>`;
+const soon = start;
 
 const top = (h1, p, visual, cls = '') => `<section class="top ${cls}"><div class="wrap">
   <div class="top__t"><h1>${h1}</h1><div><p>${p}</p><div class="row">${film}${plans}${soon}</div></div></div>
@@ -227,24 +228,24 @@ const resources = [
     </div></section>` + table(_('The numbers side by side', 'Os números lado a lado'), _('As shown on the canvas when each run ended. Cost is an estimate from the providers’ list prices.', 'Como o canvas mostrou ao final de cada execução. O custo é uma estimativa pelos preços de tabela dos provedores.'), tokenHead, tokens, 'mist') + next([N.agents, N.pricing]) + close(),
   },
   {
-    path: 'self-host/', title: _('Self-hosting', 'Orkaro na sua máquina'), desc: _('Run Orkaro on your computer or server, with Docker or Node. Your data stays in one folder on your disk.', 'Rode o Orkaro no seu computador ou servidor, com Docker ou Node. Seus dados ficam em uma pasta no seu disco.'),
-    body: top(_('Your machine, your data, your keys', 'Sua máquina, seus dados, suas chaves'), _('Orkaro runs on your computer or your own server. What leaves is what you send to the models and tools you connect.', 'O Orkaro roda no seu computador ou no seu servidor. Só sai o que você envia aos modelos e às ferramentas que conectar.'), vis('ink', `<div class="ui ui--dark ui--code ui--big"><pre class="code"><b>$</b> docker compose up -d --build\n<i>✓</i> orkaro-data\n<i>✓</i> http://localhost:8787\n<b>$</b> <span class="caret"></span></pre></div>`, 'vis--hero vis--ui'))
+    path: 'self-host/', title: _('Self-hosting', 'Orkaro na sua máquina'), desc: _('Run Orkaro on your computer or server, with Docker. Your data stays on your disk.', 'Rode o Orkaro no seu computador ou servidor, com Docker. Seus dados ficam no seu disco.'),
+    body: top(_('Your machine, your data, your keys', 'Sua máquina, seus dados, suas chaves'), _('Orkaro runs on your computer or your own server. What leaves is what you send to the models and tools you connect.', 'O Orkaro roda no seu computador ou no seu servidor. Só sai o que você envia aos modelos e às ferramentas que conectar.'), vis('ink', `<div class="ui ui--dark ui--code ui--big"><pre class="code"><b>$</b> docker compose up -d --build\n<i>✓</i> orkaro_data\n<i>✓</i> http://localhost:8787\n<b>$</b> <span class="caret"></span></pre></div>`, 'vis--hero vis--ui'))
       + trio(_('What you need', 'O que você precisa'), [
-        [_('Docker, or Node 22.18', 'Docker ou Node 22.18'), _('The setup script for macOS, Linux and Windows installs Node if yours is older.', 'O script de instalação para macOS, Linux e Windows instala o Node se o seu for mais antigo.')],
+        [_('Docker', 'Docker'), _('On macOS, Windows or Linux. One command builds Orkaro and starts it.', 'No macOS, Windows ou Linux. Um comando monta o Orkaro e o inicia.')],
         [_('A model', 'Um modelo'), _('A plan such as Claude Code or Codex, an API key, or a local model with Ollama. A simulated model lets you look around first.', 'Um plano como Claude Code ou Codex, uma chave de API ou um modelo local com Ollama. Um modelo simulado permite conhecer antes.')],
-        [_('One folder', 'Uma pasta'), _('There is no separate database to install. Everything lives in the data folder.', 'Não há banco de dados separado para instalar. Tudo fica na pasta de dados.')],
+        [_('Nothing else', 'Mais nada'), _('There is no separate database to install. Everything lives in one Docker volume.', 'Não há banco de dados separado para instalar. Tudo fica em um volume do Docker.')],
       ])
-      + table(_('What stays and what leaves', 'O que fica e o que sai'), _('With a local model and no outside tools, nothing leaves at all.', 'Com um modelo local e sem ferramentas externas, nada sai.'), [_('Data', 'Dado'), _('Where it goes', 'Para onde vai')], [
-        [_('Chats, projects, memory', 'Chats, projetos, memória'), _('Stay in your data folder', 'Ficam na sua pasta de dados')],
+      + table(_('What stays and what leaves', 'O que fica e o que sai'), _('With a local model and no outside tools, your work never leaves. Orkaro only asks orkaro.com if there is a new version, and says nothing about you.', 'Com um modelo local e sem ferramentas externas, seu trabalho não sai. O Orkaro só pergunta ao orkaro.com se há versão nova, sem dizer nada sobre você.'), [_('Data', 'Dado'), _('Where it goes', 'Para onde vai')], [
+        [_('Chats, projects, memory', 'Chats, projetos, memória'), _('Stay in the data volume', 'Ficam no volume de dados')],
         [_('API keys and tokens', 'Chaves de API e tokens'), _('Stay, encrypted with AES-256-GCM, and never go back to the browser', 'Ficam, criptografados com AES-256-GCM, e nunca voltam para o navegador')],
         [_('Prompts and the files agents read', 'Pedidos e arquivos lidos pelos agentes'), _('Go to the model you chose for that agent', 'Vão para o modelo que você escolheu para aquele agente')],
         [_('Actions in other systems', 'Ações em outros sistemas'), _('Go to the tools you connected, after the rules you set', 'Vão para as ferramentas que você conectou, conforme as suas regras')],
       ], 'mist')
-      + split(_('Backup in one command', 'Backup em um comando'), _('One file holds the database, the runs, the projects and the encryption key. Another command puts it all back.', 'Um arquivo guarda o banco de dados, as execuções, os projetos e a chave de criptografia. Outro comando coloca tudo de volta.'), [_('Orkaro can keep running meanwhile', 'O Orkaro pode continuar rodando enquanto isso'), _('Keep the file private, because it holds your keys', 'Guarde o arquivo em segredo, porque ele contém suas chaves')], vis('blue', `<div class="ui ui--dark ui--code"><pre class="code"><b>$</b> npm run backup -w server\n<i>✓</i> data/backups/\n  orkaro-2026-12-23.tgz</pre></div>`))
+      + split(_('Backup in one command', 'Backup em um comando'), _('One file holds the database, the runs, the projects and the encryption key. Another command puts it all back.', 'Um arquivo guarda o banco de dados, as execuções, os projetos e a chave de criptografia. Outro comando coloca tudo de volta.'), [_('Orkaro can keep running meanwhile', 'O Orkaro pode continuar rodando enquanto isso'), _('Keep the file private, because it holds your keys', 'Guarde o arquivo em segredo, porque ele contém suas chaves')], vis('blue', `<div class="ui ui--dark ui--code"><pre class="code"><b>$</b> docker compose exec orkaro \\\n  node server/src/admin.ts backup \\\n  /data/backups/orkaro.tgz</pre></div>`))
       + trio(_('For the people who keep it running', 'Para quem cuida do servidor'), [
         [_('Traces', 'Rastros'), _('See when each model and tool call ran. Send it all to your OpenTelemetry collector.', 'Veja quando cada chamada de modelo e ferramenta rodou. Envie tudo para o seu coletor OpenTelemetry.')],
         [_('Remote access', 'Acesso remoto'), _('Reach Orkaro from another network through a tunnel, and approve steps on your phone.', 'Acesse o Orkaro de outra rede por um túnel e aprove etapas pelo celular.')],
-        [_('Open license', 'Licença aberta'), _('The product uses the AGPL v3 license. A commercial license covers closed-source use.', 'O produto usa a licença AGPL v3. Uma licença comercial cobre o uso em código fechado.')],
+        [_('License', 'Licença'), _('Orkaro is proprietary software. The Community plan is free to use. Building it into your product takes a commercial license.', 'O Orkaro é um software proprietário. O plano Community é gratuito. Para incluí-lo no seu produto, é preciso uma licença comercial.')],
       ], 'dark') + next([N.pricing, N.control]) + close(),
   },
   {
@@ -274,4 +275,20 @@ const resources = [
   })),
 ];
 
-export const pages = [...product, ...solutions, ...resources];
+/* ---------- download, once a version is published ---------- */
+const term = (lines) => vis('ink', `<div class="ui ui--dark ui--code"><pre class="code">${lines}</pre></div>`);
+const download = () => ({
+  path: 'download/', title: _('Download Orkaro', 'Baixar o Orkaro'), desc: _(`Orkaro ${release.version} for macOS, Windows and Linux, with Docker.`, `Orkaro ${release.version} para macOS, Windows e Linux, com Docker.`),
+  body: `<section class="top"><div class="wrap"><div class="top__t"><h1>${_('Download Orkaro', 'Baixar o Orkaro')}</h1><div>
+    <p>${_('The free Community plan, complete. The same file works on macOS, Windows and Linux.', 'O plano Community, gratuito e completo. O mesmo arquivo serve para macOS, Windows e Linux.')}</p>
+    <div class="row"><a class="btn btn--blue" href="${release.href}" download>${_('Download', 'Baixar')} ${release.version}</a><a class="btn btn--line" href="https://docs.docker.com/get-docker/">${_('Get Docker', 'Instalar o Docker')}</a></div>
+    <p class="dl__f">.zip, ${release.mb} MB, <time datetime="${release.date}">${release.date}</time></p></div></div></div></section>`
+    + split(_('Install', 'Instalar'), _('Unpack the file, open a terminal in the orkaro folder and start it. The first time takes a few minutes.', 'Descompacte o arquivo, abra um terminal na pasta orkaro e inicie. A primeira vez leva alguns minutos.'), [_('Open http://localhost:8787', 'Abra http://localhost:8787'), _('The log shows your email and first password', 'O log mostra seu e-mail e a primeira senha')], term('<b>$</b> docker compose up -d --build\n<b>$</b> docker compose logs orkaro'))
+    + split(_('Update', 'Atualizar'), _('Orkaro tells you when there is a new version. On macOS and Linux, one command checks its signature, installs it, and brings yours back if the new one does not start.', 'O Orkaro avisa quando há uma versão nova. No macOS e no Linux, um comando confere a assinatura, instala e traz a sua de volta se a nova não iniciar.'), [_('On Windows, unpack the new file over the folder and start it again. The signature is not checked there.', 'No Windows, descompacte o arquivo novo sobre a pasta e inicie de novo. Nesse caso, a assinatura não é conferida.')], term('<b>$</b> ./update.sh'), 'mist')
+    + `<section class="sec"><div class="wrap dl"><div><h2>${_('In this version', 'Nesta versão')}</h2><ul class="ticks" lang="en">${release.notes.map((n) => `<li>${n}</li>`).join('')}</ul></div>
+    <div><h2>${_('Check the file', 'Conferir o arquivo')}</h2><p>${_('Its SHA-256 should be:', 'O SHA-256 dele deve ser:')}</p><code class="dl__s">${release.sha256}</code><p>macOS, Linux: <code>shasum -a 256 ${release.file}</code></p><p>Windows: <code>Get-FileHash ${release.file}</code></p></div></div></section>`
+    + next([N.host, N.pricing]),
+});
+
+export const pages = [
+  ...(release ? [download()] : []),...product, ...solutions, ...resources];

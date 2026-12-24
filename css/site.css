@@ -427,6 +427,13 @@
     .close h2 { font-size: 4rem; }
     .foot__row { display: grid; }
   }
+
+  /* download */
+  a.pill { text-decoration: none; } .tier .soon { color: var(--blue); font-size: .875rem; }
+  .dl__f { margin-top: 18px; font-size: .9375rem !important; }
+  .dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: clamp(32px, 6.4vw, 104px); }
+  .dl > * { min-width: 0; } .dl p { margin-top: 16px; color: var(--grey-l); } .dl code { font-family: 'JetBrains Mono', monospace; font-size: .875rem; overflow-wrap: anywhere; }
+  .dl__s { display: block; margin-top: 12px; padding: 14px 16px; border-radius: 12px; background: var(--mist); }
 }
 
 @layer motion {

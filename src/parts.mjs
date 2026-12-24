@@ -1,6 +1,7 @@
 // Shared pieces: header with panels, footer, and the product fragments used on several pages.
 // Text pairs stay as <<English|Português>>; "@/" becomes "/" or "/pt/" in build.mjs.
 import { readFileSync } from 'node:fs';
+import { release } from './release.mjs';
 export const partial = (name) => readFileSync(`src/partials/${name}.html`, 'utf8').trim();
 export const _ = (en, pt) => `<<${en}|${pt}>>`;
 
@@ -63,12 +64,25 @@ const nav = {
     ['solutions/prototypes/', _('Prototypes and games', 'Protótipos e jogos'), _('Something you can open, click and play', 'Algo que você abre, clica e joga'), () => vis('light', win('game', 970, 546))],
   ]],
   resources: [_('Resources', 'Recursos'), [
+    ...(release ? [['download/', _('Download', 'Baixar'), _('Orkaro for macOS, Windows and Linux', 'Orkaro para macOS, Windows e Linux'), () => vis('blue', `<div class="ui ui--dark ui--code"><pre class="code"><b>$</b> docker compose up -d --build</pre></div>`)]] : []),
     ['runs/', _('Real runs', 'Execuções reais'), _('Four recordings with time, tokens and cost', 'Quatro gravações com tempo, tokens e custo'), () => vis('ink', win('seccanvas', 1000, 640))],
     ['self-host/', _('Self-hosting', 'Na sua máquina'), _('What it needs, what stays and what leaves', 'O que precisa, o que fica e o que sai'), () => vis('blue', `<div class="ui ui--dark ui--code"><pre class="code"><b>$</b> docker compose up -d --build\n<i>✓</i> http://localhost:8787</pre></div>`)],
     ['#questions', _('Questions', 'Perguntas'), _('Keys, limits, teams and dates', 'Chaves, limites, equipes e datas'), () => vis('light', ui.models())],
   ]],
 };
 const flat = [['runs/', _('Real runs', 'Execuções reais')], ['pricing/', _('Pricing', 'Preços')], ['blog/', 'Blog']];
+
+/** What a visitor can do today: download, or wait. */
+export const start = release ? `<a class="btn btn--line" href="@/download/">${_('Download', 'Baixar')}</a>` : `<span class="soon">${_('Coming soon', 'Em breve')}</span>`;
+export const words = {
+  START: start,
+  'HOST-PILL': release ? `<a class="pill" href="@/download/">${_('Download Community', 'Baixar o Community')}</a>` : `<span class="pill">${_('Coming soon', 'Em breve')}</span>`,
+  'BUSINESS-SOON': release ? ` <span class="soon">${_('Coming soon', 'Em breve')}</span>` : '',
+  'CLOSE-H': release ? _('Run Orkaro on your machine', 'Rode o Orkaro na sua máquina') : _('Orkaro is coming soon', 'O Orkaro chega em breve'),
+  'CLOSE-A': release ? `<a class="btn btn--light" href="@/download/">${_('Download', 'Baixar')}</a>` : `<a class="btn btn--light" href="@/pricing/">${_('See the plans', 'Ver os planos')}</a>`,
+  WHEN: release ? _('Today, on your own machine, with the free Community plan. The cloud version comes later and has no date yet.', 'Hoje, na sua máquina, com o plano gratuito Community. A versão na nuvem vem depois e ainda não tem data.') : _('Soon. There is no date yet.', 'Em breve. Ainda não há data.'),
+  'OG-SOON': release ? '' : _(' Coming soon.', ' Em breve.'),
+};
 
 export const header = (path) => {
   const here = (p) => (p === path ? ' aria-current="page"' : '');
@@ -99,7 +113,7 @@ export const header = (path) => {
 
 export const footer = () => `<footer class="foot">
   <div class="wrap foot__top">
-    <div class="foot__b"><a class="brand" href="@/"><svg aria-hidden="true"><use href="#mark"/></svg><span>Orkaro</span></a><p>${_('A team of AI agents from one message. Coming soon.', 'Um time de agentes de IA a partir de uma mensagem. Em breve.')}</p></div>
+    <div class="foot__b"><a class="brand" href="@/"><svg aria-hidden="true"><use href="#mark"/></svg><span>Orkaro</span></a><p>${_('A team of AI agents from one message.', 'Um time de agentes de IA a partir de uma mensagem.')}${release ? '' : _(' Coming soon.', ' Em breve.')}</p></div>
     ${Object.values(nav).map(([name, items]) => `<nav aria-label="${name}"><h2>${name}</h2>${items.map(([p, h]) => `<a href="@/${p}">${h}</a>`).join('')}</nav>`).join('\n    ')}
     <nav aria-label="Orkaro"><h2>Orkaro</h2><a href="@/pricing/">${_('Pricing', 'Preços')}</a><a href="@/blog/">Blog</a><a href="@/#film">${_('The film', 'O filme')}</a></nav>
   </div>

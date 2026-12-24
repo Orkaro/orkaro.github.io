@@ -288,13 +288,7 @@
   .foot { background: var(--black); color: #c9d1dc; padding-bottom: 28px; overflow: clip; }
   .foot__word { font-size: 24.6vw; font-weight: 800; letter-spacing: -.055em; line-height: .74; text-align: center; padding-top: 5vw; margin-left: -.055em; margin-bottom: 4vw; color: #fff; user-select: none; pointer-events: none; }
   .foot__row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 28px; font-size: .9375rem; }
-  .foot a, .foot__joke { display: inline-block; padding: 10px 0; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--sky); } .foot a:hover, .foot__joke:hover { color: var(--sky); }
-  .specs { margin: auto; width: min(100% - 40px, 560px); padding: clamp(26px, 5vw, 44px); border: 0; border-radius: 26px; corner-shape: squircle; color: var(--ink); opacity: 0; scale: .92; transition: opacity .2s, scale .5s var(--spring), display .3s allow-discrete, overlay .3s allow-discrete; }
-  .specs:popover-open { opacity: 1; scale: 1; }
-  @starting-style { .specs:popover-open { opacity: 0; scale: .92; } }
-  .specs::backdrop { background: #050609b3; backdrop-filter: blur(6px); }
-  .specs h2 { font-size: 2.125rem; } .specs p { margin: 14px 0 20px; color: var(--grey-l); }
-  .specs ul { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; } .specs li { font: 500 .875rem/1 'JetBrains Mono', monospace; padding: 9px 11px; border-radius: 8px; background: var(--mist); }
+  .foot a { display: inline-block; padding: 10px 0; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--sky); } .foot a:hover { color: var(--sky); }
 
   @media (max-width: 1080px) {
     .bar__links { display: none; } .bar__lang { margin-left: auto; } .bar__menu { display: grid; }

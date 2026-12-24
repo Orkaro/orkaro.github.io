@@ -1,11 +1,13 @@
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const still = matchMedia('(prefers-reduced-motion: reduce)');
-const swap = (fn) => (document.startViewTransition && !still.matches ? document.startViewTransition(fn) : (fn(), null));
+const swap = (fn) => { if (document.startViewTransition && !still.matches) document.startViewTransition(fn).ready.catch(() => {}); else fn(); };
 
-/* Film: starts muted on load, opens through the logo, stops when out of view. */
-const film = $('#film'), box = $('.film'), pic = $('.film__pic'), pause = $('.film__pause');
+const film = $('#film'), theatre = $('#theatre');
 let userPaused = still.matches;
+if (film) {
+/* Film: starts muted on load, opens through the logo, stops when out of view. */
+const box = $('.film'), pic = $('.film__pic'), pause = $('.film__pause');
 if (still.matches) { film.autoplay = false; film.pause(); }
 else {
   if (scrollY < innerHeight / 2) {
@@ -22,23 +24,28 @@ film.addEventListener('timeupdate', () => box.style.setProperty('--t', film.curr
 pause.addEventListener('click', () => { userPaused = !film.paused; film.paused ? film.play() : film.pause(); });
 
 /* Theatre: the same film element moves into a dialog, so nothing is downloaded twice. */
-const theatre = $('#theatre');
 const captions = (mode) => { if (film.textTracks[0]) film.textTracks[0].mode = mode; };
 const home = document.createComment('film');
-$$('[data-theatre]').forEach((b) => b.addEventListener('click', () => {
+const watch = () => {
+  if (theatre.open) return;
   film.muted = false; film.loop = false; film.currentTime = 0;
   swap(() => {
     film.replaceWith(home); theatre.prepend(film);
     film.controls = true; captions('showing');
     theatre.showModal();
-    film.play().catch(() => {});
+    film.play().catch(() => { film.muted = true; film.play().catch(() => {}); });
   });
-}));
+};
+$$('[data-theatre]').forEach((b) => b.addEventListener('click', watch));
+/* Links to /#film open the theatre from any page. */
+const fromHash = () => { if (location.hash === '#film') { history.replaceState(null, '', location.pathname); watch(); } };
+addEventListener('hashchange', fromHash); fromHash();
 theatre.addEventListener('close', () => {
   film.pause(); film.controls = false; film.muted = true; film.loop = true; captions('disabled');
   home.replaceWith(film);
   if (!userPaused && box.getBoundingClientRect().bottom > 0) film.play().catch(() => {});
 });
+}
 
 /* Videos play only on screen. */
 const seen = new IntersectionObserver((list) => list.forEach(({ target: v, isIntersecting: on }) => {
@@ -46,8 +53,8 @@ const seen = new IntersectionObserver((list) => list.forEach(({ target: v, isInt
   if (!on) v.pause();
   else if (v === film ? !userPaused && !theatre.open : !still.matches) v.play().catch(() => {});
 }), { threshold: 0.15 });
-seen.observe(film);
-$$('.frame video').forEach((v) => { seen.observe(v); if (still.matches) v.controls = true; });
+if (film) seen.observe(film);
+$$('.frame video, .win video').forEach((v) => { seen.observe(v); if (still.matches) v.controls = true; });
 
 /* Tabs, with arrow keys. */
 const tabs = $$('[role=tab]');
@@ -67,17 +74,40 @@ tabs.forEach((t, i) => {
   });
 });
 
+/* Header: panels open on hover or click, and share one box that changes height. */
+const mega = $('#mega'), bar = $('.bar'), openers = $$('.nav > button');
+let timer;
+const show = (btn) => {
+  clearTimeout(timer);
+  openers.forEach((b) => { const on = b === btn; b.setAttribute('aria-expanded', on); $('#' + b.getAttribute('aria-controls')).classList.toggle('on', on); });
+  if (btn) mega.style.setProperty('--h', $('#' + btn.getAttribute('aria-controls')).offsetHeight + 'px');
+  mega.classList.toggle('open', !!btn);
+};
+openers.forEach((b) => {
+  b.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { clearTimeout(timer); timer = setTimeout(() => show(b), mega.classList.contains('open') ? 60 : 110); } });
+  b.addEventListener('click', (e) => show(b.getAttribute('aria-expanded') === 'true' && e.detail === 0 ? null : b));
+});
+$$('.nav > a').forEach((a) => a.addEventListener('pointerenter', () => { clearTimeout(timer); timer = setTimeout(show, 110); }));
+bar.addEventListener('pointerleave', () => { clearTimeout(timer); timer = setTimeout(show, 180); });
+bar.addEventListener('focusout', (e) => { if (e.relatedTarget && !bar.contains(e.relatedTarget)) show(); });
+bar.addEventListener('keydown', (e) => { if (e.key === 'Escape') { const b = openers.find((x) => x.getAttribute('aria-expanded') === 'true'); show(); b?.focus(); } });
+$$('.mega a').forEach((a) => a.addEventListener('click', () => show()));
+document.addEventListener('pointerdown', (e) => { if (!bar.contains(e.target)) show(); });
 $$('.menu a').forEach((a) => a.addEventListener('click', () => $('#menu').hidePopover()));
 
+/* On the home page the bar is black over the film and white after it. */
+const hero = $('.hero');
+if (hero) new IntersectionObserver(([e]) => document.body.classList.toggle('past', !e.isIntersecting), { rootMargin: '-68px 0px 0px' }).observe(hero);
+
 /* Browsers without scroll-driven animations get the same story from one number. */
-if (!CSS.supports('animation-timeline: view()') && !still.matches) {
+if ($('.how') && !CSS.supports('animation-timeline: view()') && !still.matches) {
   const how = $('.how'), pin = $('.how__pin');
   const tick = () => pin.style.setProperty('--p', Math.min(1, Math.max(0, -how.getBoundingClientRect().top / (how.offsetHeight - innerHeight))));
   addEventListener('scroll', tick, { passive: true }); tick();
 }
 
 /* The sea behind the last section: one small fragment shader, only while visible. */
-const sea = $('#sea'), gl = sea.getContext('webgl', { antialias: false, powerPreference: 'low-power' });
+const sea = $('#sea'), gl = sea?.getContext('webgl', { antialias: false, powerPreference: 'low-power' });
 if (gl) {
   const frag = `precision mediump float;uniform vec2 r;uniform float t;
   float h(vec2 p){return fract(sin(dot(p,vec2(41.3,289.1)))*43758.5);}

@@ -21,11 +21,11 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/media/film-poster.jpg" as="image">
-<link rel="stylesheet" href="/css/site.css?v=e7e91079">
+<link rel="stylesheet" href="/css/site.css?v=f8eaf934">
 <script>document.documentElement.classList.add('js')</script>
-<script src="/js/site.js?v=e7e91079" defer></script>
+<script src="/js/site.js?v=f8eaf934" defer></script>
 </head>
-<body>
+<body class="home">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="4.5 4.5 23 23"><path fill="currentColor" d="M10.80 26.26L10.98 25.77L11.39 24.55L11.82 23.32L12.25 22.09L12.71 20.85L13.19 19.61L13.71 18.38L14.26 17.15L14.87 15.93L15.52 14.72L16.24 13.52L17.03 12.34L17.89 11.18L18.83 10.04L19.86 8.93L20.60 8.20L20.56 8.58L20.44 9.73L20.36 10.89L20.31 12.06L20.29 13.24L20.30 14.42L20.35 15.62L20.44 16.81L20.56 18.02L20.73 19.22L20.94 20.43L21.19 21.64L21.48 22.84L21.82 24.05L22.21 25.26L22.41 25.55A11.5 11.5 0 1 0 10.80 26.26Z"/></symbol></svg><svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="i-claudecode" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path clip-rule="evenodd" d="M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z"></path></symbol>
 <symbol id="i-codex" viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd"><path clip-rule="evenodd" d="M8.086.457a6.105 6.105 0 013.046-.415c1.333.153 2.521.72 3.564 1.7a.117.117 0 00.107.029c1.408-.346 2.762-.224 4.061.366l.063.03.154.076c1.357.703 2.33 1.77 2.918 3.198.278.679.418 1.388.421 2.126a5.655 5.655 0 01-.18 1.631.167.167 0 00.04.155 5.982 5.982 0 011.578 2.891c.385 1.901-.01 3.615-1.183 5.14l-.182.22a6.063 6.063 0 01-2.934 1.851.162.162 0 00-.108.102c-.255.736-.511 1.364-.987 1.992-1.199 1.582-2.962 2.462-4.948 2.451-1.583-.008-2.986-.587-4.21-1.736a.145.145 0 00-.14-.032c-.518.167-1.04.191-1.604.185a5.924 5.924 0 01-2.595-.622 6.058 6.058 0 01-2.146-1.781c-.203-.269-.404-.522-.551-.821a7.74 7.74 0 01-.495-1.283 6.11 6.11 0 01-.017-3.064.166.166 0 00.008-.074.115.115 0 00-.037-.064 5.958 5.958 0 01-1.38-2.202 5.196 5.196 0 01-.333-1.589 6.915 6.915 0 01.188-2.132c.45-1.484 1.309-2.648 2.577-3.493.282-.188.55-.334.802-.438.286-.12.573-.22.861-.304a.129.129 0 00.087-.087A6.016 6.016 0 015.635 2.31C6.315 1.464 7.132.846 8.086.457zm-.804 7.85a.848.848 0 00-1.473.842l1.694 2.965-1.688 2.848a.849.849 0 001.46.864l1.94-3.272a.849.849 0 00.007-.854l-1.94-3.393zm5.446 6.24a.849.849 0 000 1.695h4.848a.849.849 0 000-1.696h-4.848z"></path></symbol>
@@ -41,26 +41,41 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="bar">
-  <a class="brand" href="#top" aria-label="Orkaro, back to top"><svg aria-hidden="true"><use href="#mark"/></svg><span>Orkaro</span></a>
-  <nav class="bar__links" aria-label="Main">
-    <a href="#how">How it works</a>
-    <a href="#runs">Real runs</a>
-    <a href="#control">Control</a>
-    <a href="#host">Self-hosting</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#questions">Questions</a>
-  </nav>
-  <a class="bar__lang" href="/pt/" hreflang="pt-BR" lang="pt-BR" aria-label="Ver em português">PT</a>
-  <button class="bar__menu" popovertarget="menu" aria-label="Open menu"><i></i><i></i></button>
+  <div class="bar__in">
+    <a class="brand" href="/" aria-label="Orkaro, home"><svg aria-hidden="true"><use href="#mark"/></svg><span>Orkaro</span></a>
+    <nav class="nav" aria-label="Main">
+      <button type="button" aria-expanded="false" aria-controls="m-product">Product<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><button type="button" aria-expanded="false" aria-controls="m-solutions">Solutions<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button><button type="button" aria-expanded="false" aria-controls="m-resources">Resources<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+      <a href="/runs/">Real runs</a><a href="/pricing/">Pricing</a><a href="/blog/">Blog</a>
+    </nav>
+    <div class="bar__end">
+      <a class="bar__lang" href="/pt/" hreflang="pt-BR" lang="pt-BR" aria-label="Ver em português">PT</a>
+      <a class="btn btn--sm btn--film" href="/#film">Watch the film</a>
+      <button class="bar__menu" popovertarget="menu" aria-label="Open menu"><i></i><i></i></button>
+    </div>
+  </div>
+  <div class="mega" id="mega"><div class="mega__box">
+    <div class="mega__p" id="m-product" role="group" aria-label="Product"><ul><li><a href="/product/agents/"><b>Agent teams</b><span>A message becomes a plan, a team and a live run</span></a></li><li><a href="/product/delivery/"><b>Checked delivery</b><span>Every promised item is tested or marked as not verified</span></a></li><li><a href="/product/control/"><b>Approvals and limits</b><span>Rules for sending, spending and deleting</span></a></li><li><a href="/product/automation/"><b>Automation and API</b><span>Schedules, events, webhooks, API and MCP</span></a></li></ul><div class="mega__v" aria-hidden="true"><div class="pv"><div class="vis vis--blue "><div class="win "><img src="/media/ui-editor.webp" width="1700" height="1000" alt="" loading="lazy"></div></div></div><div class="pv"><div class="vis vis--light "><div class="ui"><div class="ui__h"><b>Delivery</b><span>2/3</span></div><ul class="proof">
+    <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.500 8.500 6.500 11.500 12.500 5"/></svg><div><b>Filter tasks by week</b><span>Its test passes</span></div><em>Approved</em></li>
+    <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.500 8.500 6.500 11.500 12.500 5"/></svg><div><b>Works on a phone</b><span>Used in a real browser</span></div><em>Approved</em></li>
+    <li class="open"><i></i><div><b>Sends the weekly email</b><span>No mail server to test with</span></div><em>Not verified</em></li></ul></div></div></div><div class="pv"><div class="vis vis--ink "><div class="ui"><div class="ui__h"><b>Monthly budget</b><span>80%</span></div><p class="ui__n">$40 <span>of $50</span></p><div class="bar80"><i></i></div><p class="ui__s">You were notified. At 100%, no new model call starts.</p></div></div></div><div class="pv"><div class="vis vis--blue "><div class="ui"><div class="ui__h"><b>Schedules</b><span>3 active</span></div><ul class="sched">
+    <li><b>Certificate check</b><span>Weekdays at 8:00</span><i></i></li>
+    <li><b>New invoices to a table</b><span>When a PDF lands in a folder</span><i></i></li>
+    <li><b>First reply to an issue</b><span>When an issue opens</span><i></i></li></ul></div></div></div></div></div>
+    <div class="mega__p" id="m-solutions" role="group" aria-label="Solutions"><ul><li><a href="/solutions/software/"><b>Software teams</b><span>From a request to files, tests and a pull request</span></a></li><li><a href="/solutions/security/"><b>Security reviews</b><span>DNS, TLS, headers and a report with evidence</span></a></li><li><a href="/solutions/sales/"><b>Sales and content</b><span>Proposals, emails and scripts from one brief</span></a></li><li><a href="/solutions/prototypes/"><b>Prototypes and games</b><span>Something you can open, click and play</span></a></li></ul><div class="mega__v" aria-hidden="true"><div class="pv"><div class="vis vis--light "><div class="win "><img src="/media/ui-code.webp" width="1000" height="1100" alt="" loading="lazy"></div></div></div><div class="pv"><div class="vis vis--ink "><div class="win "><img src="/media/ui-seccanvas.webp" width="1000" height="640" alt="" loading="lazy"></div></div></div><div class="pv"><div class="vis vis--blue "><div class="win "><img src="/media/ui-sales.webp" width="1000" height="1100" alt="" loading="lazy"></div></div></div><div class="pv"><div class="vis vis--light "><div class="win "><img src="/media/ui-game.webp" width="970" height="546" alt="" loading="lazy"></div></div></div></div></div>
+    <div class="mega__p" id="m-resources" role="group" aria-label="Resources"><ul><li><a href="/runs/"><b>Real runs</b><span>Four recordings with time, tokens and cost</span></a></li><li><a href="/self-host/"><b>Self-hosting</b><span>What it needs, what stays and what leaves</span></a></li><li><a href="/#questions"><b>Questions</b><span>Keys, limits, teams and dates</span></a></li></ul><div class="mega__v" aria-hidden="true"><div class="pv"><div class="vis vis--ink "><div class="win "><img src="/media/ui-seccanvas.webp" width="1000" height="640" alt="" loading="lazy"></div></div></div><div class="pv"><div class="vis vis--blue "><div class="ui ui--dark ui--code"><pre class="code"><b>$</b> docker compose up -d --build
+<i>✓</i> http://localhost:8787</pre></div></div></div><div class="pv"><div class="vis vis--light "><div class="ui"><div class="ui__h"><b>Your team</b><span>4 agents</span></div><ul class="team">
+    <li><b>Researcher</b><span><svg aria-hidden="true"><use href="#i-geminicli"/></svg>Gemini</span></li>
+    <li><b>Writer</b><span><svg aria-hidden="true"><use href="#i-claude"/></svg>Claude Sonnet</span></li>
+    <li><b>Developer</b><span><svg aria-hidden="true"><use href="#i-claude"/></svg>Claude Opus</span></li>
+    <li><b>Reviewer</b><span><svg aria-hidden="true"><use href="#i-openai"/></svg>GPT</span></li></ul></div></div></div></div></div>
+  </div></div>
 </header>
 <nav id="menu" class="menu" popover aria-label="Mobile menu">
-  <a href="#how">How it works</a>
-  <a href="#runs">Real runs</a>
-  <a href="#plans">Compatible models</a>
-  <a href="#control">Control</a>
-  <a href="#host">Self-hosting</a>
-  <a href="#pricing">Pricing</a>
-  <a href="#questions">Questions</a>
+  <details name="menu" open><summary>Product<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary><a href="/product/agents/">Agent teams</a><a href="/product/delivery/">Checked delivery</a><a href="/product/control/">Approvals and limits</a><a href="/product/automation/">Automation and API</a></details>
+  <details name="menu"><summary>Solutions<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary><a href="/solutions/software/">Software teams</a><a href="/solutions/security/">Security reviews</a><a href="/solutions/sales/">Sales and content</a><a href="/solutions/prototypes/">Prototypes and games</a></details>
+  <details name="menu"><summary>Resources<svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary><a href="/runs/">Real runs</a><a href="/self-host/">Self-hosting</a><a href="/#questions">Questions</a></details>
+  <a class="menu__a" href="/pricing/">Pricing</a><a class="menu__a" href="/blog/">Blog</a>
+  <a class="btn btn--blue" href="/#film">Watch the film</a>
 </nav>
 
 <main id="main">
@@ -94,6 +109,22 @@
 <dialog class="theatre" id="theatre" aria-label="Orkaro teaser, 90 seconds">
   <form method="dialog"><button class="btn btn--light">Close film</button></form>
 </dialog>
+
+<section class="strip" id="plans">
+  <div class="wrap">
+    <h2>Works with the AI plans you already pay for</h2>
+<ul class="logos">
+      <li><svg aria-hidden="true"><use href="#i-claudecode"/></svg>Claude Code</li>
+      <li><svg aria-hidden="true"><use href="#i-codex"/></svg>Codex</li>
+      <li><svg aria-hidden="true"><use href="#i-geminicli"/></svg>Gemini CLI</li>
+      <li><svg aria-hidden="true"><use href="#i-githubcopilot"/></svg>GitHub Copilot</li>
+      <li><svg aria-hidden="true"><use href="#i-cursor"/></svg>Cursor Agent</li>
+      <li><svg aria-hidden="true"><use href="#i-opencode"/></svg>OpenCode</li>
+      <li><svg aria-hidden="true"><use href="#i-qwen"/></svg>Qwen Code</li>
+      <li><svg aria-hidden="true"><use href="#i-grok"/></svg>Grok CLI</li>
+    </ul>
+  </div>
+</section>
 
 <section class="how" id="how">
   <div class="how__pin">
@@ -160,39 +191,15 @@
   </div>
 </section>
 
-<section class="plans" id="plans">
+<section class="sec works" id="control">
   <div class="wrap">
-    <div class="head">
-      <h2>Works with the AI plans you already pay for</h2>
-      <p>Connect the official command-line apps and mix them in one workflow. API keys work too, from more than 35 providers, and so do local models through Ollama or LM Studio.</p>
-    </div>
-    <ul class="logos">
-      <li><svg aria-hidden="true"><use href="#i-claudecode"/></svg>Claude Code</li>
-      <li><svg aria-hidden="true"><use href="#i-codex"/></svg>Codex</li>
-      <li><svg aria-hidden="true"><use href="#i-geminicli"/></svg>Gemini CLI</li>
-      <li><svg aria-hidden="true"><use href="#i-githubcopilot"/></svg>GitHub Copilot</li>
-      <li><svg aria-hidden="true"><use href="#i-cursor"/></svg>Cursor Agent</li>
-      <li><svg aria-hidden="true"><use href="#i-opencode"/></svg>OpenCode</li>
-      <li><svg aria-hidden="true"><use href="#i-qwen"/></svg>Qwen Code</li>
-      <li><svg aria-hidden="true"><use href="#i-grok"/></svg>Grok CLI</li>
-    </ul>
-  </div>
-</section>
-
-<section class="control" id="control">
-  <div class="wrap control__grid">
-    <div class="control__text">
-      <h2>Agents ask before they send, spend or delete</h2>
-      <p>You see exactly what will be done and decide there, or from Telegram, Slack or Discord. Everything agents do outside Orkaro stays in an activity log.</p>
-      <table class="rules">
-        <caption class="vh">Default rule for each kind of action</caption>
-        <tr><th scope="row">Send and publish</th><td>Ask first</td></tr>
-        <tr><th scope="row">Spend and move money</th><td>Ask first</td></tr>
-        <tr><th scope="row">Delete</th><td>Ask first</td></tr>
-        <tr><th scope="row">Create and update</th><td class="ok">Allow</td></tr>
-      </table>
-    </div>
-    <form class="gate" id="gate">
+    <div class="head"><h2>Built so you can leave it working</h2><p>Orkaro checks what the agents hand over, asks before anything that cannot be undone, and starts again when there is something new to do.</p></div>
+    <div class="tiles">
+      <article><div class="vis vis--light "><div class="ui"><div class="ui__h"><b>Delivery</b><span>2/3</span></div><ul class="proof">
+    <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.500 8.500 6.500 11.500 12.500 5"/></svg><div><b>Filter tasks by week</b><span>Its test passes</span></div><em>Approved</em></li>
+    <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.500 8.500 6.500 11.500 12.500 5"/></svg><div><b>Works on a phone</b><span>Used in a real browser</span></div><em>Approved</em></li>
+    <li class="open"><i></i><div><b>Sends the weekly email</b><span>No mail server to test with</span></div><em>Not verified</em></li></ul></div></div><h3>It checks the work before calling it done</h3><p>Another agent tests each promised item, and says so when it could not.</p><a class="more" href="/product/delivery/">Checked delivery<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.500 3.500"/></svg></a></article>
+      <article><div class="vis vis--blue "><form class="gate" id="gate">
       <fieldset>
         <legend>An agent wants to send an email</legend>
         <dl>
@@ -211,34 +218,28 @@
         <p class="g-no">Declined by you. Nothing was sent, and the agent knows why.</p>
         <button type="reset">Ask again</button>
       </div>
-    </form>
+    </form></div><h3>It asks before it sends, spends or deletes</h3><p>Decide here, or from Telegram, Slack or Discord. Try the buttons.</p><a class="more" href="/product/control/">Approvals and limits<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.500 3.500"/></svg></a></article>
+      <article><div class="vis vis--ink "><div class="ui"><div class="ui__h"><b>Your team</b><span>4 agents</span></div><ul class="team">
+    <li><b>Researcher</b><span><svg aria-hidden="true"><use href="#i-geminicli"/></svg>Gemini</span></li>
+    <li><b>Writer</b><span><svg aria-hidden="true"><use href="#i-claude"/></svg>Claude Sonnet</span></li>
+    <li><b>Developer</b><span><svg aria-hidden="true"><use href="#i-claude"/></svg>Claude Opus</span></li>
+    <li><b>Reviewer</b><span><svg aria-hidden="true"><use href="#i-openai"/></svg>GPT</span></li></ul></div></div><h3>Each agent gets the model that suits it</h3><p>Mix providers and plans in one workflow, and fix any choice by hand.</p><a class="more" href="/product/agents/">Agent teams<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.500 3.500"/></svg></a></article>
+      <article><div class="vis vis--blue "><div class="ui"><div class="ui__h"><b>Schedules</b><span>3 active</span></div><ul class="sched">
+    <li><b>Certificate check</b><span>Weekdays at 8:00</span><i></i></li>
+    <li><b>New invoices to a table</b><span>When a PDF lands in a folder</span><i></i></li>
+    <li><b>First reply to an issue</b><span>When an issue opens</span><i></i></li></ul></div></div><h3>It starts by itself</h3><p>At a set time, when a file lands in a folder, or when an issue opens.</p><a class="more" href="/product/automation/">Automation and API<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.500 3.500"/></svg></a></article>
+    </div>
   </div>
 </section>
 
-<section class="after" id="after">
+<section class="sec mist" id="solutions">
   <div class="wrap">
-    <h2>The project keeps going after the first run</h2>
-    <div class="bento">
-      <article class="card card--patch">
-        <div class="card__t"><h3>Changes only what you ask</h3><p>Ask for a fix in the same chat. Agents read the project and write back only the files they change, with a diff you can revert.</p></div>
-        <pre class="diff" aria-hidden="true"><code><i>src/filters.ts</i>
-<span>  export function due(tasks, range) {</span>
-<span>    if (range === 'today') return today(tasks)</span>
-<ins>+   if (range === 'week') return week(tasks)</ins>
-<span>    return tasks</span>
-<span>  }</span></code></pre>
-      </article>
-      <article class="card card--time">
-        <div class="card__t"><h3>Runs on a schedule</h3><p>“Every weekday at 8:00, check our certificate.” It also starts when an issue opens or a file lands in a folder.</p></div>
-        <div class="week" aria-hidden="true"><i class="on">Mon</i><i class="on">Tue</i><i class="on">Wed</i><i class="on">Thu</i><i class="on">Fri</i><i>Sat</i><i>Sun</i></div>
-      </article>
-      <article class="card card--mem">
-        <div class="card__t"><h3>Remembers the project</h3><p>Every chat in a project shares one codebase and one memory of what was decided.</p></div>
-      </article>
-      <article class="card card--check">
-        <div class="card__t"><h3>Opens the app before calling it done</h3><p>Orkaro starts what the agents built, clicks through it in a real browser at desktop and phone size, and keeps the screenshots.</p></div>
-        <div class="devices" aria-hidden="true"><img src="/media/lumen.jpg" alt="" loading="lazy" width="1280" height="800"><span><img src="/media/lumen-phone.jpg" alt="" loading="lazy" width="700" height="1400"></span></div>
-      </article>
+    <h2 class="sec__h">What teams can hand over</h2>
+    <div class="exp">
+      <a href="/solutions/software/" class="exp__a vis--light"><img src="/media/lumen.jpg" alt="" width="1280" height="800" loading="lazy"><span><b>Software<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.500 3.500"/></svg></b><i>From a request to files, tests and a pull request</i></span></a>
+      <a href="/solutions/security/" class="exp__a vis--ink"><img src="/media/ui-seccanvas.webp" alt="" width="1000" height="640" loading="lazy"><span><b>Security<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.500 3.500"/></svg></b><i>Network checks and a report with evidence</i></span></a>
+      <a href="/solutions/sales/" class="exp__a vis--blue"><img src="/media/ui-sales.webp" alt="" width="1000" height="1100" loading="lazy"><span><b>Sales and content<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.500 3.500"/></svg></b><i>A proposal, emails and a call script from one brief</i></span></a>
+      <a href="/solutions/prototypes/" class="exp__a vis--light"><img src="/media/ui-game.webp" alt="" width="970" height="546" loading="lazy"><span><b>Prototypes and games<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.500 3.500"/></svg></b><i>Something you can open, click and play</i></span></a>
     </div>
   </div>
 </section>
@@ -303,21 +304,31 @@
   </div>
 </section>
 
+<section class="sec mist"><div class="wrap"><div class="head"><h2>From the blog</h2><p><a class="more" href="/blog/">All posts<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.500 3.500"/></svg></a></p></div><div class="posts"><a class="post" href="/blog/meet-orkaro/"><div class="vis vis--blue "><svg class="post__m" aria-hidden="true"><use href="#mark"/></svg></div><h3>Meet Orkaro</h3><p>Why we are building a place where one message puts a team of agents to work.</p><time datetime="2026-12-23">December 23, 2026</time></a><a class="post" href="/blog/four-runs/"><div class="vis vis--ink "><div class="win "><img src="/media/ui-seccanvas.webp" width="1000" height="640" alt="" loading="lazy"></div></div><h3>Four runs, with time and cost</h3><p>A landing page, a security report, a game and a launch kit: what each run used.</p><time datetime="2026-12-23">December 23, 2026</time></a><a class="post" href="/blog/what-done-means/"><div class="vis vis--light "><div class="ui"><div class="ui__h"><b>Delivery</b><span>2/3</span></div><ul class="proof">
+    <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.500 8.500 6.500 11.500 12.500 5"/></svg><div><b>Filter tasks by week</b><span>Its test passes</span></div><em>Approved</em></li>
+    <li><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.500 8.500 6.500 11.500 12.500 5"/></svg><div><b>Works on a phone</b><span>Used in a real browser</span></div><em>Approved</em></li>
+    <li class="open"><i></i><div><b>Sends the weekly email</b><span>No mail server to test with</span></div><em>Not verified</em></li></ul></div></div><h3>What done means</h3><p>How Orkaro decides that work was delivered, and what it says when it cannot tell.</p><time datetime="2026-12-23">December 23, 2026</time></a></div></div></section>
+
 <section class="close">
   <canvas id="sea" aria-hidden="true"></canvas>
   <div class="wrap close__in">
     <h2>Orkaro is coming soon</h2>
-    <div class="row"><a class="btn btn--light" href="#pricing">See the plans</a><button class="btn btn--ghost" type="button" data-theatre>Watch the film</button></div>
+    <div class="row"><a class="btn btn--light" href="/pricing/">See the plans</a><a class="btn btn--ghost" href="/#film">Watch the film</a></div>
   </div>
 </section>
+
 </main>
 
 <footer class="foot">
-  <div class="foot__word" aria-hidden="true">ORKARO</div>
-  <div class="wrap foot__row">
-    <p>© 2026 Orkaro</p>
-    <p>Product names and logos are trademarks of their owners.</p>
+  <div class="wrap foot__top">
+    <div class="foot__b"><a class="brand" href="/"><svg aria-hidden="true"><use href="#mark"/></svg><span>Orkaro</span></a><p>A team of AI agents from one message. Coming soon.</p></div>
+    <nav aria-label="Product"><h2>Product</h2><a href="/product/agents/">Agent teams</a><a href="/product/delivery/">Checked delivery</a><a href="/product/control/">Approvals and limits</a><a href="/product/automation/">Automation and API</a></nav>
+    <nav aria-label="Solutions"><h2>Solutions</h2><a href="/solutions/software/">Software teams</a><a href="/solutions/security/">Security reviews</a><a href="/solutions/sales/">Sales and content</a><a href="/solutions/prototypes/">Prototypes and games</a></nav>
+    <nav aria-label="Resources"><h2>Resources</h2><a href="/runs/">Real runs</a><a href="/self-host/">Self-hosting</a><a href="/#questions">Questions</a></nav>
+    <nav aria-label="Orkaro"><h2>Orkaro</h2><a href="/pricing/">Pricing</a><a href="/blog/">Blog</a><a href="/#film">The film</a></nav>
   </div>
+  <div class="foot__word" aria-hidden="true">ORKARO</div>
+  <div class="wrap foot__row"><p>© 2026 Orkaro</p><p>Product names and logos are trademarks of their owners.</p></div>
 </footer>
 </body>
 </html>

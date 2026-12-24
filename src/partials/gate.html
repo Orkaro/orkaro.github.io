@@ -1,0 +1,20 @@
+    <form class="gate" id="gate">
+      <fieldset>
+        <legend><<An agent wants to send an email|Um agente quer enviar um <span style="white-space:nowrap">e-mail</span>>></legend>
+        <dl>
+          <dt><<To|Para>></dt><dd>team@client.example</dd>
+          <dt><<Subject|Assunto>></dt><dd><<Launch proposal, one page|Proposta de lançamento, uma página>></dd>
+          <dt><<Attached|Anexo>></dt><dd>proposal.pdf</dd>
+        </dl>
+        <div class="gate__act">
+          <label class="btn btn--blue"><input type="radio" name="gate" value="yes"><<Approve|Aprovar>></label>
+          <label class="btn btn--line"><input type="radio" name="gate" value="no"><<Decline|Recusar>></label>
+        </div>
+      </fieldset>
+      <div class="gate__log" aria-live="polite">
+        <p class="g-wait"><<The run is waiting. Try it.|A execução está esperando. Experimente.>></p>
+        <p class="g-yes"><<Approved by you. The email goes out and the run continues.|Aprovado por você. O e-mail sai e a execução continua.>></p>
+        <p class="g-no"><<Declined by you. Nothing was sent, and the agent knows why.|Recusado por você. Nada foi enviado, e o agente fica sabendo.>></p>
+        <button type="reset"><<Ask again|Perguntar de novo>></button>
+      </div>
+    </form>

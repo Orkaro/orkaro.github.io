@@ -1,2 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://orkaro.com/</loc></url><url><loc>https://orkaro.com/pt/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://orkaro.com/</loc></url>
+  <url><loc>https://orkaro.com/pt/</loc></url>
+  <url><loc>https://orkaro.com/product/agents/</loc></url>
+  <url><loc>https://orkaro.com/pt/product/agents/</loc></url>
+  <url><loc>https://orkaro.com/product/delivery/</loc></url>
+  <url><loc>https://orkaro.com/pt/product/delivery/</loc></url>
+  <url><loc>https://orkaro.com/product/control/</loc></url>
+  <url><loc>https://orkaro.com/pt/product/control/</loc></url>
+  <url><loc>https://orkaro.com/product/automation/</loc></url>
+  <url><loc>https://orkaro.com/pt/product/automation/</loc></url>
+  <url><loc>https://orkaro.com/solutions/software/</loc></url>
+  <url><loc>https://orkaro.com/pt/solutions/software/</loc></url>
+  <url><loc>https://orkaro.com/solutions/security/</loc></url>
+  <url><loc>https://orkaro.com/pt/solutions/security/</loc></url>
+  <url><loc>https://orkaro.com/solutions/sales/</loc></url>
+  <url><loc>https://orkaro.com/pt/solutions/sales/</loc></url>
+  <url><loc>https://orkaro.com/solutions/prototypes/</loc></url>
+  <url><loc>https://orkaro.com/pt/solutions/prototypes/</loc></url>
+  <url><loc>https://orkaro.com/runs/</loc></url>
+  <url><loc>https://orkaro.com/pt/runs/</loc></url>
+  <url><loc>https://orkaro.com/self-host/</loc></url>
+  <url><loc>https://orkaro.com/pt/self-host/</loc></url>
+  <url><loc>https://orkaro.com/pricing/</loc></url>
+  <url><loc>https://orkaro.com/pt/pricing/</loc></url>
+  <url><loc>https://orkaro.com/blog/</loc></url>
+  <url><loc>https://orkaro.com/pt/blog/</loc></url>
+  <url><loc>https://orkaro.com/blog/meet-orkaro/</loc></url>
+  <url><loc>https://orkaro.com/pt/blog/meet-orkaro/</loc></url>
+  <url><loc>https://orkaro.com/blog/four-runs/</loc></url>
+  <url><loc>https://orkaro.com/pt/blog/four-runs/</loc></url>
+  <url><loc>https://orkaro.com/blog/what-done-means/</loc></url>
+  <url><loc>https://orkaro.com/pt/blog/what-done-means/</loc></url>
+</urlset>

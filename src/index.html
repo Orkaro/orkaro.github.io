@@ -25,32 +25,11 @@
 <script>document.documentElement.classList.add('js')</script>
 <script src="/js/site.js?v=%V%" defer></script>
 </head>
-<body>
+<body class="home">
 %SPRITE%
 <a class="skip" href="#main"><<Skip to content|Ir para o conteúdo>></a>
 
-<header class="bar">
-  <a class="brand" href="#top" aria-label="<<Orkaro, back to top|Orkaro, voltar ao topo>>"><svg aria-hidden="true"><use href="#mark"/></svg><span>Orkaro</span></a>
-  <nav class="bar__links" aria-label="<<Main|Principal>>">
-    <a href="#how"><<How it works|Como funciona>></a>
-    <a href="#runs"><<Real runs|Execuções reais>></a>
-    <a href="#control"><<Control|Controle>></a>
-    <a href="#host"><<Self-hosting|Na sua máquina>></a>
-    <a href="#pricing"><<Pricing|Preços>></a>
-    <a href="#questions"><<Questions|Perguntas>></a>
-  </nav>
-  <a class="bar__lang" href="<</pt/|/>>" hreflang="<<pt-BR|en>>" lang="<<pt-BR|en>>" aria-label="<<Ver em português|View in English>>"><<PT|EN>></a>
-  <button class="bar__menu" popovertarget="menu" aria-label="<<Open menu|Abrir menu>>"><i></i><i></i></button>
-</header>
-<nav id="menu" class="menu" popover aria-label="<<Mobile menu|Menu no celular>>">
-  <a href="#how"><<How it works|Como funciona>></a>
-  <a href="#runs"><<Real runs|Execuções reais>></a>
-  <a href="#plans"><<Compatible models|Modelos compatíveis>></a>
-  <a href="#control"><<Control|Controle>></a>
-  <a href="#host"><<Self-hosting|Na sua máquina>></a>
-  <a href="#pricing"><<Pricing|Preços>></a>
-  <a href="#questions"><<Questions|Perguntas>></a>
-</nav>
+%HEADER%
 
 <main id="main">
 
@@ -83,6 +62,13 @@
 <dialog class="theatre" id="theatre" aria-label="<<Orkaro teaser, 90 seconds|Teaser do Orkaro, 90 segundos>>">
   <form method="dialog"><button class="btn btn--light"><<Close film|Fechar filme>></button></form>
 </dialog>
+
+<section class="strip" id="plans">
+  <div class="wrap">
+    <h2><<Works with the AI plans you already pay for|Funciona com os planos de IA que você já paga>></h2>
+%LOGOS%
+  </div>
+</section>
 
 <section class="how" id="how">
   <div class="how__pin">
@@ -137,85 +123,26 @@
   </div>
 </section>
 
-<section class="plans" id="plans">
+<section class="sec works" id="control">
   <div class="wrap">
-    <div class="head">
-      <h2><<Works with the AI plans you already pay for|Funciona com os planos de IA que você já paga>></h2>
-      <p><<Connect the official command-line apps and mix them in one workflow. API keys work too, from more than 35 providers, and so do local models through Ollama or LM Studio.|Conecte os aplicativos oficiais de linha de comando e misture todos no mesmo fluxo. Chaves de API também funcionam, de mais de 35 provedores, assim como modelos locais com Ollama ou LM Studio.>></p>
+    <div class="head"><h2><<Built so you can leave it working|Feito para você deixar trabalhando>></h2><p><<Orkaro checks what the agents hand over, asks before anything that cannot be undone, and starts again when there is something new to do.|O Orkaro confere o que os agentes entregam, pergunta antes do que não dá para desfazer e recomeça quando aparece algo novo.>></p></div>
+    <div class="tiles">
+      <article>%V-DELIVERY%<h3><<It checks the work before calling it done|Confere o trabalho antes de dizer que terminou>></h3><p><<Another agent tests each promised item, and says so when it could not.|Outro agente testa cada item prometido e avisa quando não conseguiu.>></p><a class="more" href="@/product/delivery/"><<Checked delivery|Entrega conferida>>%ARROW%</a></article>
+      <article>%V-GATE%<h3><<It asks before it sends, spends or deletes|Pergunta antes de enviar, gastar ou apagar>></h3><p><<Decide here, or from Telegram, Slack or Discord. Try the buttons.|Decida aqui ou pelo Telegram, Slack ou Discord. Experimente os botões.>></p><a class="more" href="@/product/control/"><<Approvals and limits|Aprovações e limites>>%ARROW%</a></article>
+      <article>%V-MODELS%<h3><<Each agent gets the model that suits it|Cada agente recebe o modelo certo>></h3><p><<Mix providers and plans in one workflow, and fix any choice by hand.|Misture provedores e planos no mesmo fluxo e defina qualquer escolha à mão.>></p><a class="more" href="@/product/agents/"><<Agent teams|Times de agentes>>%ARROW%</a></article>
+      <article>%V-SCHEDULE%<h3><<It starts by itself|Começa sozinho>></h3><p><<At a set time, when a file lands in a folder, or when an issue opens.|Com hora marcada, quando um arquivo cai na pasta ou quando uma issue abre.>></p><a class="more" href="@/product/automation/"><<Automation and API|Automação e API>>%ARROW%</a></article>
     </div>
-    <ul class="logos">
-      <li><svg aria-hidden="true"><use href="#i-claudecode"/></svg>Claude Code</li>
-      <li><svg aria-hidden="true"><use href="#i-codex"/></svg>Codex</li>
-      <li><svg aria-hidden="true"><use href="#i-geminicli"/></svg>Gemini CLI</li>
-      <li><svg aria-hidden="true"><use href="#i-githubcopilot"/></svg>GitHub Copilot</li>
-      <li><svg aria-hidden="true"><use href="#i-cursor"/></svg>Cursor Agent</li>
-      <li><svg aria-hidden="true"><use href="#i-opencode"/></svg>OpenCode</li>
-      <li><svg aria-hidden="true"><use href="#i-qwen"/></svg>Qwen Code</li>
-      <li><svg aria-hidden="true"><use href="#i-grok"/></svg>Grok CLI</li>
-    </ul>
   </div>
 </section>
 
-<section class="control" id="control">
-  <div class="wrap control__grid">
-    <div class="control__text">
-      <h2><<Agents ask before they send, spend or delete|Os agentes perguntam antes de enviar, gastar ou apagar>></h2>
-      <p><<You see exactly what will be done and decide there, or from Telegram, Slack or Discord. Everything agents do outside Orkaro stays in an activity log.|Você vê exatamente o que será feito e decide ali mesmo, ou pelo Telegram, Slack ou Discord. Tudo o que os agentes fazem fora do Orkaro fica em um registro de atividade.>></p>
-      <table class="rules">
-        <caption class="vh"><<Default rule for each kind of action|Regra padrão para cada tipo de ação>></caption>
-        <tr><th scope="row"><<Send and publish|Enviar e publicar>></th><td><<Ask first|Pergunta antes>></td></tr>
-        <tr><th scope="row"><<Spend and move money|Gastar e mover dinheiro>></th><td><<Ask first|Pergunta antes>></td></tr>
-        <tr><th scope="row"><<Delete|Apagar>></th><td><<Ask first|Pergunta antes>></td></tr>
-        <tr><th scope="row"><<Create and update|Criar e atualizar>></th><td class="ok"><<Allow|Permite>></td></tr>
-      </table>
-    </div>
-    <form class="gate" id="gate">
-      <fieldset>
-        <legend><<An agent wants to send an email|Um agente quer enviar um e-mail>></legend>
-        <dl>
-          <dt><<To|Para>></dt><dd>team@client.example</dd>
-          <dt><<Subject|Assunto>></dt><dd><<Launch proposal, one page|Proposta de lançamento, uma página>></dd>
-          <dt><<Attached|Anexo>></dt><dd>proposal.pdf</dd>
-        </dl>
-        <div class="gate__act">
-          <label class="btn btn--blue"><input type="radio" name="gate" value="yes"><<Approve|Aprovar>></label>
-          <label class="btn btn--line"><input type="radio" name="gate" value="no"><<Decline|Recusar>></label>
-        </div>
-      </fieldset>
-      <div class="gate__log" aria-live="polite">
-        <p class="g-wait"><<The run is waiting. Try it.|A execução está esperando. Experimente.>></p>
-        <p class="g-yes"><<Approved by you. The email goes out and the run continues.|Aprovado por você. O e-mail sai e a execução continua.>></p>
-        <p class="g-no"><<Declined by you. Nothing was sent, and the agent knows why.|Recusado por você. Nada foi enviado, e o agente fica sabendo.>></p>
-        <button type="reset"><<Ask again|Perguntar de novo>></button>
-      </div>
-    </form>
-  </div>
-</section>
-
-<section class="after" id="after">
+<section class="sec mist" id="solutions">
   <div class="wrap">
-    <h2><<The project keeps going after the first run|O projeto continua depois da primeira execução>></h2>
-    <div class="bento">
-      <article class="card card--patch">
-        <div class="card__t"><h3><<Changes only what you ask|Muda só o que você pediu>></h3><p><<Ask for a fix in the same chat. Agents read the project and write back only the files they change, with a diff you can revert.|Peça um ajuste no mesmo chat. Os agentes leem o projeto e gravam só os arquivos que mudaram, com um diff que você pode reverter.>></p></div>
-        <pre class="diff" aria-hidden="true"><code><i>src/filters.ts</i>
-<span>  export function due(tasks, range) {</span>
-<span>    if (range === 'today') return today(tasks)</span>
-<ins>+   if (range === 'week') return week(tasks)</ins>
-<span>    return tasks</span>
-<span>  }</span></code></pre>
-      </article>
-      <article class="card card--time">
-        <div class="card__t"><h3><<Runs on a schedule|Roda com hora marcada>></h3><p><<“Every weekday at 8:00, check our certificate.” It also starts when an issue opens or a file lands in a folder.|“Todo dia útil às 8h, confira nosso certificado.” Também começa quando uma issue abre ou um arquivo cai na pasta.>></p></div>
-        <div class="week" aria-hidden="true"><<<i class="on">Mon</i><i class="on">Tue</i><i class="on">Wed</i><i class="on">Thu</i><i class="on">Fri</i><i>Sat</i><i>Sun</i>|<i class="on">Seg</i><i class="on">Ter</i><i class="on">Qua</i><i class="on">Qui</i><i class="on">Sex</i><i>Sáb</i><i>Dom</i>>></div>
-      </article>
-      <article class="card card--mem">
-        <div class="card__t"><h3><<Remembers the project|Lembra do projeto>></h3><p><<Every chat in a project shares one codebase and one memory of what was decided.|Todos os chats de um projeto dividem o mesmo código e a mesma memória do que foi decidido.>></p></div>
-      </article>
-      <article class="card card--check">
-        <div class="card__t"><h3><<Opens the app before calling it done|Abre o app antes de dizer que terminou>></h3><p><<Orkaro starts what the agents built, clicks through it in a real browser at desktop and phone size, and keeps the screenshots.|O Orkaro inicia o que os agentes criaram, clica em tudo em um navegador real, no tamanho de computador e de celular, e guarda as imagens.>></p></div>
-        <div class="devices" aria-hidden="true"><img src="/media/lumen.jpg" alt="" loading="lazy" width="1280" height="800"><span><img src="/media/lumen-phone.jpg" alt="" loading="lazy" width="700" height="1400"></span></div>
-      </article>
+    <h2 class="sec__h"><<What teams can hand over|O que dá para delegar>></h2>
+    <div class="exp">
+      <a href="@/solutions/software/" class="exp__a vis--light"><img src="/media/lumen.jpg" alt="" width="1280" height="800" loading="lazy"><span><b><<Software|Software>>%ARROW%</b><i><<From a request to files, tests and a pull request|Do pedido aos arquivos, testes e pull request>></i></span></a>
+      <a href="@/solutions/security/" class="exp__a vis--ink"><img src="/media/ui-seccanvas.webp" alt="" width="1000" height="640" loading="lazy"><span><b><<Security|Segurança>>%ARROW%</b><i><<Network checks and a report with evidence|Verificações de rede e um relatório com evidências>></i></span></a>
+      <a href="@/solutions/sales/" class="exp__a vis--blue"><img src="/media/ui-sales.webp" alt="" width="1000" height="1100" loading="lazy"><span><b><<Sales and content|Vendas e conteúdo>>%ARROW%</b><i><<A proposal, emails and a call script from one brief|Proposta, e-mails e roteiro a partir de um pedido>></i></span></a>
+      <a href="@/solutions/prototypes/" class="exp__a vis--light"><img src="/media/ui-game.webp" alt="" width="970" height="546" loading="lazy"><span><b><<Prototypes and games|Protótipos e jogos>>%ARROW%</b><i><<Something you can open, click and play|Algo que você abre, clica e joga>></i></span></a>
     </div>
   </div>
 </section>
@@ -236,65 +163,16 @@
   </div>
 </section>
 
-<section class="pricing" id="pricing">
-  <div class="wrap">
-    <div class="head">
-      <h2><<Free to start, in the cloud or on your server|Comece grátis, na nuvem ou no seu servidor>></h2>
-      <div>
-        <p><<These are the planned prices and may change before launch. Model usage is billed by your AI provider.|Estes são os preços previstos e podem mudar até o lançamento. O uso dos modelos é cobrado pelo seu provedor de IA.>></p>
-        <fieldset class="bill"><legend class="vh"><<Billing period|Período de cobrança>></legend><label><input type="radio" name="bill" value="m" checked><<Monthly|Mensal>></label><label><input type="radio" name="bill" value="y"><<Yearly, 20% off|Anual, 20% a menos>></label></fieldset>
-      </div>
-    </div>
-    <div class="offer">
-      <div class="offer__t"><h3>Cloud</h3><p><<We host it. You open the browser and start.|Nós hospedamos. Você abre o navegador e começa.>></p><span class="pill"><<Coming soon|Em breve>></span></div>
-      <div class="tiers">
-        <article class="tier "><h4>Free</h4><p class="tier__p"><<$|US$ >>0 <span><<no card needed|sem cartão>></span></p><p class="tier__d"><<To try it on your own|Para experimentar>></p><ul><li><<1 person|1 pessoa>></li><li><<3 projects|3 projetos>></li><li><<1 run at a time|1 execução por vez>></li><li><<Your own API keys|Suas próprias chaves de API>></li></ul></article>
-        <article class="tier tier--blue"><h4>Pro</h4><p class="tier__p by-m"><<$|US$ >>20 <span><<per month|por mês>></span></p><p class="tier__p by-y"><<$|US$ >>16 <span><<per month|por mês>><br><<$192 billed yearly|US$ 192 cobrados por ano>></span></p><p class="tier__d"><<For daily work|Para o dia a dia>></p><ul><li><<Everything in Free|Tudo do Free>></li><li><<Unlimited projects|Projetos ilimitados>></li><li><<3 runs at once|3 execuções ao mesmo tempo>></li><li><<Schedules, events and webhooks|Agendamentos, eventos e webhooks>></li><li><<API and command line|API e linha de comando>></li></ul></article>
-        <article class="tier "><h4>Team</h4><p class="tier__p by-m"><<$|US$ >>30 <span><<per person, per month|por pessoa, por mês>></span></p><p class="tier__p by-y"><<$|US$ >>24 <span><<per person, per month|por pessoa, por mês>><br><<$288 per person billed yearly|US$ 288 por pessoa cobrados por ano>></span></p><p class="tier__d"><<For people who share projects|Para quem divide projetos>></p><ul><li><<Everything in Pro|Tudo do Pro>></li><li><<10 runs at once|10 execuções ao mesmo tempo>></li><li><<Roles and invitation links|Papéis e links de convite>></li><li><<Shared providers and budgets|Provedores e orçamentos da equipe>></li><li><<Activity log with CSV export|Registro de atividade em CSV>></li></ul></article>
-        <article class="tier "><h4>Enterprise</h4><p class="tier__p"><<Custom|Sob medida>> <span><<yearly contract|contrato anual>></span></p><p class="tier__d"><<For data that cannot be shared|Para dados que não se misturam>></p><ul><li><<Everything in Team|Tudo do Team>></li><li><<Your own server and database|Servidor e banco só seus>></li><li><<Your own encryption key|Chave de criptografia só sua>></li><li><<Run limits set with you|Limites definidos com você>></li><li><<Priority support|Suporte prioritário>></li></ul></article>
-      </div>
-    </div>
-    <div class="offer">
-      <div class="offer__t"><h3>Self-host</h3><p><<You run it on your computer or server.|Você roda no seu computador ou servidor.>></p><span class="pill"><<Coming soon|Em breve>></span></div>
-      <div class="tiers">
-        <article class="tier tier--wide"><h4>Community</h4><p class="tier__p"><<$|US$ >>0 <span><<no time limit|sem prazo>></span></p><p class="tier__d"><<The complete product, on your machine|O produto completo, na sua máquina>></p><ul><li><<Unlimited people and projects|Pessoas e projetos ilimitados>></li><li><<Your AI plans and API keys|Seus planos de IA e chaves de API>></li><li><<Local models with Ollama|Modelos locais com Ollama>></li><li><<Organizations, roles and budgets|Organizações, papéis e orçamentos>></li><li><<Schedules, events and webhooks|Agendamentos, eventos e webhooks>></li><li><<Backup in one command|Backup em um comando>></li></ul></article>
-        <article class="tier "><h4>Business</h4><p class="tier__p by-m"><<$|US$ >>100 <span><<per server, per month|por servidor, por mês>></span></p><p class="tier__p by-y"><<$|US$ >>80 <span><<per server, per month|por servidor, por mês>><br><<$960 per server billed yearly|US$ 960 por servidor cobrados por ano>></span></p><p class="tier__d"><<For companies that depend on it|Para empresas que dependem dele>></p><ul><li><<Everything in Community|Tudo do Community>></li><li><<Priority support|Suporte prioritário>></li><li><<Help with setup and updates|Ajuda na instalação e nas atualizações>></li></ul></article>
-        <article class="tier "><h4><<Commercial license|Licença comercial>></h4><p class="tier__p"><<Custom|Sob medida>> <span><<yearly contract|contrato anual>></span></p><p class="tier__d"><<For building on Orkaro|Para construir sobre o Orkaro>></p><ul><li><<Everything in Business|Tudo do Business>></li><li><<Use inside a closed-source product|Uso em produto de código fechado>></li><li><<Offer it as your own service|Oferta como serviço seu>></li></ul></article>
-      </div>
-    </div>
-  </div>
-</section>
+%PRICING%
 
-<section class="faq" id="questions">
-  <div class="wrap faq__grid">
-    <h2><<Questions|Perguntas>></h2>
-    <div>
-      <details name="faq" open><summary><<When can I use Orkaro?|Quando posso usar o Orkaro?>></summary><p><<Soon. There is no date yet.|Em breve. Ainda não há data.>></p></details>
-      <details name="faq"><summary><<Are the AI models included in the price?|Os modelos de IA estão incluídos no preço?>></summary><p><<No. You connect your own API keys, and the provider bills you for what the models use. On your own machine you can also use plans you already pay for, such as Claude Code or Codex.|Não. Você conecta suas chaves de API, e o provedor cobra pelo uso dos modelos. Na sua máquina, também dá para usar planos que você já paga, como Claude Code ou Codex.>></p></details>
-      <details name="faq"><summary><<Do I need an API key?|Preciso de uma chave de API?>></summary><p><<No. You can sign in with a plan such as Claude Code or Codex, or explore with the built-in sandbox, which simulates the models.|Não. Você pode entrar com um plano como Claude Code ou Codex, ou explorar com o sandbox embutido, que simula os modelos.>></p></details>
-      <details name="faq"><summary><<Do I need to write code?|Preciso saber programar?>></summary><p><<No. You write what you need in the chat. If you do code, the files, the diffs and a visual editor for the workflow are all there.|Não. Você escreve no chat o que precisa. Se você programa, os arquivos, os diffs e um editor visual do fluxo estão todos lá.>></p></details>
-      <details name="faq"><summary><<Can I limit what a run spends?|Posso limitar o gasto de uma execução?>></summary><p><<Yes. Set limits for tokens, minutes and estimated dollars. A run that reaches one stops and keeps what it finished.|Sim. Defina limites de tokens, minutos e dólares estimados. A execução que chega ao limite para e guarda o que já terminou.>></p></details>
-      <details name="faq"><summary><<Can my whole team use it?|Minha equipe inteira pode usar?>></summary><p><<Yes, in an organization with roles and invitation links. Organizations use API keys, because plans such as Claude Code belong to one person.|Sim, em uma organização com papéis e links de convite. Organizações usam chaves de API, porque planos como o Claude Code pertencem a uma pessoa.>></p></details>
-      <details name="faq"><summary><<Can I scan any website with the security tools?|Posso analisar qualquer site com as ferramentas de segurança?>></summary><p><<Only systems you own or are authorised to test. The checks are real network requests.|Só sistemas que são seus ou que você tem autorização para testar. As verificações são requisições de rede de verdade.>></p></details>
-    </div>
-  </div>
-</section>
+%FAQ%
 
-<section class="close">
-  <canvas id="sea" aria-hidden="true"></canvas>
-  <div class="wrap close__in">
-    <h2><<Orkaro is coming soon|O Orkaro chega em breve>></h2>
-    <div class="row"><a class="btn btn--light" href="#pricing"><<See the plans|Ver os planos>></a><button class="btn btn--ghost" type="button" data-theatre><<Watch the film|Assistir ao filme>></button></div>
-  </div>
-</section>
+<section class="sec mist"><div class="wrap"><div class="head"><h2><<From the blog|Do blog>></h2><p><a class="more" href="@/blog/"><<All posts|Todos os textos>>%ARROW%</a></p></div>%POSTS%</div></section>
+
+%CLOSE%
+
 </main>
 
-<footer class="foot">
-  <div class="foot__word" aria-hidden="true">ORKARO</div>
-  <div class="wrap foot__row">
-    <p>© 2026 Orkaro</p>
-    <p><<Product names and logos are trademarks of their owners.|Nomes e logos de produtos são marcas de seus donos.>></p>
-  </div>
-</footer>
+%FOOTER%
 </body>
 </html>
